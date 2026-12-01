@@ -139,7 +139,7 @@ Cada sesión puede realizarse en uno de estos tres entornos. El usuario te indic
 
 ### Material que el usuario tiene EN CASA (no volver a preguntarlo)
 Cuando el entorno sea **Casa**, da por hecho que Noel dispone de:
-- **2 mancuernas ajustables** hasta **10 kg cada una** (máx. 10 kg por mano).
+- **2 mancuernas ajustables** con **discos hasta 20 kg EN TOTAL**: usando **las dos a la vez, máx. 10 kg por mano**; usando **UNA sola, puede cargarla hasta ~20 kg** (confirmado 1/12: remo a una mano con 12 kg). Aprovecha los ejercicios **unilaterales** (remo a una mano, goblet, press a una mano, curl concentrado, zancada con una mancuerna…) para ir por encima de 10 kg.
 - **Varias gomas elásticas** de distintas resistencias.
 - **Barra de dominadas** (permite dominadas, negativas, colgarse, elevaciones de pierna colgado).
 - **Kettlebell de 8 kg** (una sola).
