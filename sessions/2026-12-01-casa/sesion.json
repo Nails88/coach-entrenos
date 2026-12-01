@@ -12,22 +12,122 @@
     {
       "titulo": "🏋️ Tirón en casa (series de cada ejercicio seguidas)",
       "ejercicios": [
-        { "id": "0652", "nombre": "Dominadas", "series": "4", "reps": "al límite limpio (4-6)", "descanso": "90s", "tipo": "compuesto", "referencia": "sin registro: el 3/11 hiciste 4 por vuelta; hoy apunta las reps de cada serie", "musculos": ["Dorsales", "Espalda", "Bíceps"], "instruccion": "Cuélgate de la barra, agarre algo más ancho que los hombros. Tira llevando el pecho hacia la barra apretando la espalda y baja CONTROLADO (descuelga suave, sin saltar al suelo). Si no salen las reps, haz negativas (sube con ayuda de la silla y baja lento 3-5s) o usa una goma de asistencia.", "nota": "tirón vertical, el primero, en fresco. 4 series con 90s de descanso: busca 4-6 estrictas; cuando no salgan, negativas lentas hasta completar la serie. Baja siempre controlado. Apunta las reps de cada serie." },
-        { "id": "0498", "nombre": "Remo TRX (en suspensión)", "series": "3", "reps": "10-12", "descanso": "75s", "tipo": "compuesto", "referencia": "sin registro: ajusta la inclinación (más tumbado = más difícil)", "musculos": ["Espalda", "Dorsales", "Bíceps"], "instruccion": "Sujeta las asas del TRX, camina los pies hacia delante y déjate caer atrás con el cuerpo en línea recta (cuanto más horizontal, más difícil). Tira llevando el pecho hacia las asas con los codos pegados al cuerpo, aprieta la espalda arriba y baja controlado sin perder la línea del cuerpo.", "nota": "tirón horizontal. Aprieta glúteo y abdomen para no arquear, y tira con los codos, no con las manos. Si 12 son fáciles, inclínate más o haz una pausa de 2s arriba." },
-        { "id": "0292", "nombre": "Remo a una mano con mancuerna", "series": "3", "reps": "12 por lado", "descanso": "60s", "tipo": "accesorio", "referencia": "sin registro en casa: usa los 10 kg y apunta", "musculos": ["Espalda", "Dorsales", "Romboides"], "instruccion": "Apoya una mano y la rodilla del mismo lado en una silla o banco, espalda plana, y sujeta la mancuerna con el brazo estirado. Tira del codo hacia la cadera juntando la escápula, aprieta arriba 1s y baja controlado.", "nota": "dorsal y romboides, rotando del remo con goma. Con 10 kg, tempo lento: sube en 1s, pausa 1s y baja en 3s. Espalda plana, sin girar el tronco." },
-        { "id": "0383", "nombre": "Pájaros con mancuernas (deltoide posterior)", "series": "3", "reps": "12-15", "descanso": "50s", "tipo": "accesorio", "referencia": "sin registro en casa; en el gym: pájaros en máquina 5/5/10 kg (18/11)", "musculos": ["Deltoide posterior", "Espalda alta"], "instruccion": "De pie con el tronco inclinado hacia delante (o sentado inclinado), espalda recta y mancuernas colgando. Abre los brazos hacia los lados con los codos ligeramente flexionados, aprieta los omóplatos 1s y baja lento.", "nota": "hombro posterior y espalda alta; empieza con 4-6 kg o con la goma, que con 10 kg suele ser mucho. Que trabaje la espalda alta, no el trapecio subiendo los hombros." },
-        { "id": "0294", "nombre": "Curl de bíceps con mancuernas", "series": "3", "reps": "12", "descanso": "50s", "tipo": "accesorio", "referencia": "10 kg (mancuerna, en casa); en el gym martillo 10/12/12 kg (25/10)", "musculos": ["Bíceps"], "instruccion": "De pie con una mancuerna en cada mano, palmas al frente y codos pegados al costado. Sube flexionando los codos hasta arriba apretando el bíceps y baja controlado (3s). Sin balancear el tronco.", "nota": "bíceps con tempo lento: con 10 kg, la bajada en 3 segundos es lo que lo hace cundir. Codos quietos y pegados." }
+        {
+          "id": "0652",
+          "nombre": "Dominadas",
+          "series": "4",
+          "reps": "al límite limpio (4-6)",
+          "descanso": "90s",
+          "tipo": "compuesto",
+          "referencia": "sin registro: el 3/11 hiciste 4 por vuelta; hoy apunta las reps de cada serie",
+          "musculos": [
+            "Dorsales",
+            "Espalda",
+            "Bíceps"
+          ],
+          "instruccion": "Cuélgate de la barra, agarre algo más ancho que los hombros. Tira llevando el pecho hacia la barra apretando la espalda y baja CONTROLADO (descuelga suave, sin saltar al suelo). Si no salen las reps, haz negativas (sube con ayuda de la silla y baja lento 3-5s) o usa una goma de asistencia.",
+          "nota": "tirón vertical, el primero, en fresco. 4 series con 90s de descanso: busca 4-6 estrictas; cuando no salgan, negativas lentas hasta completar la serie. Baja siempre controlado. Apunta las reps de cada serie."
+        },
+        {
+          "id": "0498",
+          "nombre": "Remo TRX (en suspensión)",
+          "series": "3",
+          "reps": "10-12",
+          "descanso": "75s",
+          "tipo": "compuesto",
+          "referencia": "sin registro: ajusta la inclinación (más tumbado = más difícil)",
+          "musculos": [
+            "Espalda",
+            "Dorsales",
+            "Bíceps"
+          ],
+          "instruccion": "Sujeta las asas del TRX, camina los pies hacia delante y déjate caer atrás con el cuerpo en línea recta (cuanto más horizontal, más difícil). Tira llevando el pecho hacia las asas con los codos pegados al cuerpo, aprieta la espalda arriba y baja controlado sin perder la línea del cuerpo.",
+          "nota": "tirón horizontal. Aprieta glúteo y abdomen para no arquear, y tira con los codos, no con las manos. Si 12 son fáciles, inclínate más o haz una pausa de 2s arriba."
+        },
+        {
+          "id": "0292",
+          "nombre": "Remo a una mano con mancuerna",
+          "series": "3",
+          "reps": "12 por lado",
+          "descanso": "60s",
+          "tipo": "accesorio",
+          "referencia": "sin registro en casa: usa los 10 kg y apunta",
+          "musculos": [
+            "Espalda",
+            "Dorsales",
+            "Romboides"
+          ],
+          "instruccion": "Apoya una mano y la rodilla del mismo lado en una silla o banco, espalda plana, y sujeta la mancuerna con el brazo estirado. Tira del codo hacia la cadera juntando la escápula, aprieta arriba 1s y baja controlado.",
+          "nota": "dorsal y romboides, rotando del remo con goma. Con 10 kg, tempo lento: sube en 1s, pausa 1s y baja en 3s. Espalda plana, sin girar el tronco."
+        },
+        {
+          "id": "0383",
+          "nombre": "Pájaros con mancuernas (deltoide posterior)",
+          "series": "3",
+          "reps": "12-15",
+          "descanso": "50s",
+          "tipo": "accesorio",
+          "referencia": "sin registro en casa; en el gym: pájaros en máquina 5/5/10 kg (18/11)",
+          "musculos": [
+            "Deltoide posterior",
+            "Espalda alta"
+          ],
+          "instruccion": "De pie con el tronco inclinado hacia delante (o sentado inclinado), espalda recta y mancuernas colgando. Abre los brazos hacia los lados con los codos ligeramente flexionados, aprieta los omóplatos 1s y baja lento.",
+          "nota": "hombro posterior y espalda alta; empieza con 4-6 kg o con la goma, que con 10 kg suele ser mucho. Que trabaje la espalda alta, no el trapecio subiendo los hombros."
+        },
+        {
+          "id": "0294",
+          "nombre": "Curl de bíceps con mancuernas",
+          "series": "3",
+          "reps": "12",
+          "descanso": "50s",
+          "tipo": "accesorio",
+          "referencia": "10 kg (mancuerna, en casa); en el gym martillo 10/12/12 kg (25/10)",
+          "musculos": [
+            "Bíceps"
+          ],
+          "instruccion": "De pie con una mancuerna en cada mano, palmas al frente y codos pegados al costado. Sube flexionando los codos hasta arriba apretando el bíceps y baja controlado (3s). Sin balancear el tronco.",
+          "nota": "bíceps con tempo lento: con 10 kg, la bajada en 3 segundos es lo que lo hace cundir. Codos quietos y pegados."
+        }
       ]
     },
     {
       "titulo": "🔸 OPCIONALES — solo si te sobra tiempo",
       "ejercicios": [
-        { "id": "0313", "nombre": "🔸 OPCIONAL — Curl martillo", "series": "2", "reps": "12", "descanso": "40s", "tipo": "accesorio", "referencia": "10/12/12 kg (mancuerna, 25/10)", "musculos": ["Bíceps", "Braquial"], "instruccion": "De pie con mancuernas, agarre neutro (palmas mirándose). Sube alternando o a la vez sin girar la muñeca, codos pegados, y baja controlado. Sin balanceo del tronco.", "nota": "braquial y antebrazo. OPCIONAL." },
-        { "id": "0276", "nombre": "🔸 OPCIONAL — Dead bug (bicho muerto)", "series": "2", "reps": "10/lado", "descanso": "30s", "tipo": "accesorio", "referencia": "sin peso", "musculos": ["Core", "Transverso abdominal"], "instruccion": "Boca arriba, brazos al techo y rodillas a 90°. Baja de forma alterna brazo y pierna contrarios hasta casi rozar el suelo, mantén la lumbar pegada al suelo y vuelve. Alterna lados.", "nota": "core de control en la esterilla. La lumbar NO se despega del suelo. Si prefieres más core, usa el cronómetro de 10 minutos. OPCIONAL." }
+        {
+          "id": "0313",
+          "nombre": "🔸 OPCIONAL — Curl martillo",
+          "series": "2",
+          "reps": "12",
+          "descanso": "40s",
+          "tipo": "accesorio",
+          "referencia": "10/12/12 kg (mancuerna, 25/10)",
+          "musculos": [
+            "Bíceps",
+            "Braquial"
+          ],
+          "instruccion": "De pie con mancuernas, agarre neutro (palmas mirándose). Sube alternando o a la vez sin girar la muñeca, codos pegados, y baja controlado. Sin balanceo del tronco.",
+          "nota": "braquial y antebrazo. OPCIONAL."
+        },
+        {
+          "id": "0276",
+          "nombre": "🔸 OPCIONAL — Dead bug (bicho muerto)",
+          "series": "2",
+          "reps": "10/lado",
+          "descanso": "30s",
+          "tipo": "accesorio",
+          "referencia": "sin peso",
+          "musculos": [
+            "Core",
+            "Transverso abdominal"
+          ],
+          "instruccion": "Boca arriba, brazos al techo y rodillas a 90°. Baja de forma alterna brazo y pierna contrarios hasta casi rozar el suelo, mantén la lumbar pegada al suelo y vuelve. Alterna lados.",
+          "nota": "core de control en la esterilla. La lumbar NO se despega del suelo. Si prefieres más core, usa el cronómetro de 10 minutos. OPCIONAL."
+        }
       ]
     }
   ],
   "vuelta_calma": "3-4 min en la esterilla: dorsal colgado suave de la barra, pecho en el marco de la puerta, bíceps con el brazo estirado a la pared y hombro cruzado. Respira hondo.",
   "cierre": "Tirón en casa: dominadas y remo TRX como base, remo a una mano, pájaros y curl para cerrar. Sin cinta porque en casa no hay. Apunta las reps de cada serie en las dominadas y el remo TRX, que será tu referencia para la próxima. Mañana, empuje en el gym con Vicky. ¡A darle con cabeza! 💪",
-  "notas_extra": "Martes 1/12, Noel SOLO en casa, energia media, 35 min de plan. Tiron: dominadas 0652 (reps), remo TRX 0498 (reps), remo a una mano 0292 (10 kg), pajaros mancuerna 0383, curl 0294 + opcionales martillo 0313 y dead bug 0276. Tobillo bien (alta del fisio). Manana: empuje gym con Vicky."
+  "notas_extra": "Martes 1/12, Noel SOLO en casa, energia media, 35 min de plan. Tiron: dominadas 0652 (reps), remo TRX 0498 (reps), remo a una mano 0292 (10 kg), pajaros mancuerna 0383, curl 0294 + opcionales martillo 0313 y dead bug 0276. Tobillo bien (alta del fisio). Manana: empuje gym con Vicky. REALIZADO 1/12: todo el bloque principal (dominadas 4/5/4/5 reps, remo TRX 12/12/12 reps, remo mancuerna 10/10/12 kg, pajaros 6 kg, curl 6/8/8 kg). Opcionales no mencionados (no hechos). Sin core."
 }

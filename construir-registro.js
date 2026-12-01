@@ -33,6 +33,8 @@ const META = {
   '1409': ['Hip thrust / puente de glúteo', 'Pierna'], '0597': ['Abducción sentado (abrir)', 'Pierna'], '0598': ['Aducción sentado (cerrar)', 'Pierna'],
   '0549': ['Kettlebell swing (ruso)', 'Pierna'],
   '0274': ['Crunch con peso (balón/disco)', 'Core'],
+  '0652': ['Dominadas (repeticiones)', 'Tirón'], '0498': ['Remo TRX (repeticiones)', 'Tirón'], '0292': ['Remo a una mano con mancuerna', 'Tirón'],
+  '0383': ['Pájaros con mancuernas', 'Tirón'], '0294': ['Curl de bíceps con mancuernas', 'Tirón'],
   '0201': ['Tríceps pushdown (polea alta)', 'Empuje']
 };
 const GRUPOS = ['Empuje', 'Tirón', 'Pierna', 'Core', 'Otros'];
