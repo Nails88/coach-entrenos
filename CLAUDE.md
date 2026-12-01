@@ -65,6 +65,14 @@ tiene GIF de crunch con balón.
 (poco exigentes), así que van bien como cierre en **días muy fundidos** (mucho metcon/AMRAP previo).
 Reserva el **core más exigente** (v-sit/hollow, plancha larga, colgado…) para días con energía.
 
+## CORE 10 MIN CON CRONÓMETRO (artefacto aparte — `construir-core10.js`, 30/11)
+Mini-sesión de core en el suelo que Noel pide en días sin gym: **10 ejercicios, cada uno 2 veces seguidas, 20 s trabajo + 10 s descanso** (60 s/ejercicio = 10 min), con cronómetro a pantalla completa (GIF, cuenta atrás, pitidos/vibración, pausa/saltar). Funcionó bien (formato y tiempos OK). Primera versión: `sessions/2026-11-30-core10/`. Para otra versión edita el array `EJ` de `construir-core10.js` (ids del catálogo + pista), cambia la carpeta de salida/fecha y publícala.
+**Preferencias de Noel para estas rutinas (rotar, pero con estas reglas):**
+- **Siempre EMPIEZA por un crunch y TERMINA por plancha ESTÁTICA** (sin giro; el GIF `0464` muestra giro → dejar claro en la pista que es estática). Entre medias, **ir rotando** ejercicios.
+- **NO le gustan** los crunches de oblicuos tumbado de lado ni el crunch cruzado codo-rodilla (cree que no son buenos para la columna): **no volver a ponerlos**. En su lugar, **plancha lateral** (cada lado = una de las 2 pasadas del ejercicio; catálogo: `3544` incline side plank con `nombre` override, o `0664`), y plancha estática final aparte.
+- **Ideas para rotar:** V-ups (`0507` jackknife sit-up / `1014`), dead bug `0276`, reverse crunch `0872`, flutter kicks `0459`, elevación de piernas tumbado `0620`, giro ruso sin peso o con kettlebell `0687`, escalador lento `0630`, **rueda abdominal** (tiene una; GIF cercano `0971`/`3637`; empezar corto/de rodillas), **kettlebell de 8 kg** (vueltas alrededor del cuerpo / halo, windmill `0554`, giro ruso con KB; el catálogo no tiene el "around the body", usar un GIF cercano con `nombre` override).
+- Core en el suelo, nada de polea ni colgado (regla general más arriba).
+
 ## REGISTRO DE PESOS (referencia entre sesiones)
 
 El usuario reporta los pesos usados tras entrenar (los suyos y los de su **novia**, entrenan juntos).
