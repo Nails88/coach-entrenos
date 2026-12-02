@@ -44,6 +44,13 @@
         "ella": "40/60/70 kg (barra, peso total con la barra)"
       }
     ],
+    "2143": [
+      {
+        "fecha": "2026-12-02",
+        "tu": "4/5 kg (mancuerna)",
+        "ella": "2/4 kg (mancuerna)"
+      }
+    ],
     "0577": [
       {
         "fecha": "2026-08-29",
@@ -119,6 +126,11 @@
         "fecha": "2026-11-24",
         "tu": "40/45/50 kg",
         "ella": "17,5/25/30 kg"
+      },
+      {
+        "fecha": "2026-12-02",
+        "tu": "40/45/50 kg",
+        "ella": "17,5/25/30 kg"
       }
     ],
     "0314": [
@@ -135,6 +147,11 @@
       {
         "fecha": "2026-11-18",
         "tu": "10/12 kg (mancuerna)",
+        "ella": "10/12 kg (mancuerna)"
+      },
+      {
+        "fecha": "2026-12-02",
+        "tu": "10/14 kg (mancuerna)",
         "ella": "10/12 kg (mancuerna)"
       }
     ],
@@ -181,6 +198,11 @@
       },
       {
         "fecha": "2026-11-24",
+        "tu": "8/10/12 kg (mancuerna)",
+        "ella": "6/8/10 kg (mancuerna)"
+      },
+      {
+        "fecha": "2026-12-02",
         "tu": "8/10/12 kg (mancuerna)",
         "ella": "6/8/10 kg (mancuerna)"
       }
@@ -751,6 +773,11 @@
         "fecha": "2026-11-15",
         "tu": "15/17,5 kg (pushdown, polea alta)",
         "ella": "12,5/15 kg (pushdown, polea alta)"
+      },
+      {
+        "fecha": "2026-12-02",
+        "tu": "15/15/16 kg (pushdown, polea alta)",
+        "ella": "12,5/12,5/12,5 kg (pushdown, polea alta)"
       }
     ],
     "0599": [
@@ -798,6 +825,13 @@
         "fecha": "2026-12-01",
         "tu": "6/8/8 kg (mancuerna)",
         "ella": "-"
+      }
+    ],
+    "0596c": [
+      {
+        "fecha": "2026-12-02",
+        "tu": "20/25/27,5 kg (codos apoyados)",
+        "ella": "10/15/17,5 kg (codos apoyados)"
       }
     ]
   }
