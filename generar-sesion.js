@@ -197,7 +197,7 @@ function logFor(ej) {
   let sets = parseInt(ej.series, 10);
   if (!(sets >= 1 && sets <= 8)) sets = 1;
   const pre = prellenado[ej.id] || {};
-  return wexRow({ nombre, sets, pre: { tu: pre.tu || [], ella: pre.ella || [] }, prev: pesosAnteriores(ej.id) });
+  return wexRow({ nombre, sets, pre: { tu: pre.tu || [], ella: pre.ella || [] }, prev: pesosAnteriores(ej.peso_id || ej.id) });
 }
 const hayRegistro = !spec.sin_registrador && (spec.bloques || []).some(b => (b.ejercicios || []).some(e => e.id !== '3666'));
 

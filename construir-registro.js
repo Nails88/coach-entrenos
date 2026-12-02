@@ -25,7 +25,7 @@ const C_ELLA = '#ff8fab';  // color línea Vicky
 const META = {
   '0577': ['Press de pecho en máquina', 'Empuje'], '0314': ['Press inclinado con mancuernas', 'Empuje'],
   '0426': ['Press de hombro con mancuernas', 'Empuje'], '0334': ['Elevaciones laterales', 'Empuje'],
-  '0194': ['Extensión de tríceps (sobre la cabeza)', 'Empuje'], '0596': ['Pec deck (contractor de pecho)', 'Empuje'],
+  '0194': ['Extensión de tríceps (sobre la cabeza)', 'Empuje'], '0596': ['Pec deck de asas (brazos casi estirados)', 'Empuje'], '0596c': ['Pec deck con codos apoyados', 'Empuje'],
   '0198': ['Jalón vertical (Vertical Traction)', 'Tirón'], '0861': ['Remo sentado en polea', 'Tirón'],
   '2143': ['Elevación lateral hasta arriba (around the world)', 'Empuje'], '0602': ['Reverse fly (pájaros)', 'Tirón'], '0868': ['Curl en polea', 'Tirón'], '0313': ['Curl martillo con mancuernas', 'Tirón'],
   '0043': ['Back squat (barra libre)', 'Pierna'], '0085': ['Peso muerto rumano', 'Pierna'], '0739': ['Prensa 45°', 'Pierna'],
