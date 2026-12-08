@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COACH — Tirón (espalda / bíceps) · 2026-12-08</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --card-bg: #1a1d24;
+    --accent: #2fb8a0;
+    --text: #f2f2f2;
+    --muted: #9aa0ab;
+    --border: #2a2e37;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 24px 16px 60px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  header { margin-bottom: 28px; }
+  header .eyebrow {
+    color: var(--accent);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+  }
+  header h1 { margin: 6px 0 8px; font-size: 1.8rem; }
+  header p { color: var(--muted); margin: 0; line-height: 1.5; }
+  .meta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+  .pill {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .pill b { color: var(--text); }
+  .prose { color: var(--muted); line-height: 1.6; margin-top: -6px; }
+  .block-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 32px 0 14px;
+    color: var(--accent);
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 16px;
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 18px;
+  }
+  .card img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #000;
+  }
+  .card-body h3 { margin: 0 0 4px; font-size: 1.1rem; }
+  .tipo {
+    display: inline-block; font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.02em; padding: 2px 8px; border-radius: 6px; margin-bottom: 8px;
+  }
+  .tipo-comp { background: color-mix(in srgb, var(--accent) 22%, transparent); color: var(--accent); }
+  .tipo-acc { background: #2a2e37; color: var(--muted); }
+  .muscles { font-size: 0.8rem; color: var(--muted); margin-bottom: 10px; }
+  .muscles span {
+    background: color-mix(in srgb, var(--accent) 15%, transparent);
+    color: var(--accent);
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-right: 6px;
+    display: inline-block;
+  }
+  .prescription { display: flex; gap: 18px; margin-bottom: 10px; font-size: 0.9rem; }
+  .prescription div b { display: block; font-size: 1.05rem; }
+  .prescription div span { color: var(--muted); font-size: 0.75rem; text-transform: uppercase; }
+  .instructions { font-size: 0.85rem; color: var(--muted); line-height: 1.5; margin: 0; }
+  .note { font-size: 0.8rem; color: var(--accent); margin-top: 6px; }
+  .reglog { display: flex; flex-direction: column; gap: 8px; margin: 4px 0 12px; }
+  .card .wex { margin-top: 12px; background: #0f1115; }
+  .card .wex .wname { font-size: 0; margin: 0; }
+  .card .wex .wname::before { content: "⚖️ Pesos de hoy"; font-size: 0.85rem; font-weight: 700; color: var(--accent); }
+  .wex { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; background: var(--card-bg); }
+  .wname { font-weight: 600; font-size: 0.95rem; margin-bottom: 6px; }
+  .whead { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  .whead .wname { margin-bottom: 6px; }
+  .wacts { display: flex; gap: 6px; flex: none; }
+  .wrep { padding: 5px 10px; font-size: 0.78rem; font-weight: 700; border-radius: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
+  .wx { padding: 5px 9px; font-size: 0.8rem; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--muted); cursor: pointer; }
+  .wline { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+  .wwho { width: 42px; flex: none; font-size: 0.75rem; color: var(--muted); }
+  .wsets { display: flex; gap: 5px; flex-wrap: wrap; }
+  .win { width: 48px; padding: 8px 4px; text-align: center; font-size: 16px; border-radius: 8px; border: 1px solid var(--border); background: #0f1115; color: var(--text); }
+  .win:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+  .win::placeholder { color: #565b66; }
+  .wbtns { display: flex; gap: 10px; margin-bottom: 10px; }
+  .wbtns button { padding: 10px 16px; font-size: 0.95rem; font-weight: 700; border: none; border-radius: 8px; background: var(--accent); color: #0f1115; cursor: pointer; }
+  #wcopy { background: var(--card-bg); color: var(--text); border: 1px solid var(--border); }
+  .wsec { background: transparent !important; color: var(--muted) !important; border: 1px solid var(--border) !important; margin-left: auto; }
+  .wsec.warn { color: #ff5a3c !important; border-color: #ff5a3c !important; }
+  .wnotes { width: 100%; min-height: 96px; padding: 10px; font: 16px/1.5 inherit; font-family: inherit; border-radius: 8px; border: 1px solid var(--border); background: #0f1115; color: var(--text); resize: vertical; margin-bottom: 12px; }
+  .wnotes:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+  #wout { width: 100%; min-height: 80px; padding: 10px; font: 0.9rem/1.5 ui-monospace, monospace; border-radius: 8px; border: 1px solid var(--accent); background: #0f1115; color: var(--text); resize: vertical; margin-bottom: 12px; }
+  .ref {
+    font-size: 0.82rem; font-weight: 600; color: var(--text);
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    border-left: 3px solid var(--accent); padding: 5px 10px; border-radius: 6px;
+    margin: 8px 0 0;
+  }
+  footer {
+    margin-top: 36px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  @media (max-width: 560px) {
+    .card { grid-template-columns: 1fr; }
+    .card img { width: 100%; height: auto; max-height: 260px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">COACH · Sesión de hoy</div>
+    <h1>Tirón (espalda / bíceps)</h1>
+    <p>Tirón de hoy en el gym, Noel y Vicky. Llevas 4 días desde la pierna del 4/12 y esta es la sesión de tirón que quedó pendiente: hoy es TIRÓN (espalda y bíceps) y no carga el tobillo, así que va perfecto tras la molestia puntual de la excursión. Plan de 45-50 min (con esperas, lo normal es ~1h10). Estructura: 2 básicos (jalón y remo sentado), 2 novedades de espalda (remo alto en máquina y pullover en polea con brazos rectos), pájaros y curl martillo, plancha lateral para el core y, al final, 2 🔸 OPCIONALES (curl en polea y plancha estática) solo si vais bien de tiempo. Cinta: NOEL, hoy SIN subir el trote: con la molestia de ayer, caminata rápida y trote suave solo si el tobillo va perfecto (máximo ~2 min, lo que ya hiciste); VICKY, 1 km a trote suave como siempre. Formato gym: SERIES de cada ejercicio seguidas (con su descanso) antes de pasar al siguiente. Jalón y remo primero, en fresco; los accesorios se reordenan si hay cola. Pesos en cada ejercicio; en las notas, cómo notas el tobillo y lo que cambiéis.</p>
+    <div class="meta-row">
+      <div class="pill">Entorno: <b>Gimnasio con máquinas y mancuernas</b></div>
+      <div class="pill">Tiempo: <b>~45-50 min de plan (en la práctica, ~1h10 con esperas)</b></div>
+      <div class="pill">Energía: <b>Media</b></div>
+      <div class="pill">Objetivo: <b>Definición / pérdida de grasa</b></div>
+    </div>
+  </header>
+
+  <div class="block-title">🔥 Calentamiento</div>
+  <p class="prose">1 km en la cinta (8-10 min). Vicky: 1 km a trote suave, como siempre. Noel: camina rápido; si el tobillo va perfecto, trota suave 1-2 minutos (sin pasarte del trote de la última vez), y acaba caminando hasta completar el kilómetro. Si el tobillo avisa en cualquier momento, todo caminando. Después, movilidad de hombro y escápulas (círculos de brazos, retracciones de escápula) y 1-2 series de aproximación ligeras en el jalón.</p>
+
+  <div class="block-title">🏋️ Básicos (3 series cada uno)</div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0198-RVwzP10.gif" alt="Vertical Traction / Jalón vertical" loading="lazy">
+    <div class="card-body">
+      <h3>Vertical Traction / Jalón vertical</h3>
+      <span class="tipo tipo-comp">🔒 Compuesto · haz primero</span>
+      <div class="muscles"><span>Dorsales</span><span>Espalda</span></div>
+        <div class="prescription">
+          <div><b>3</b><span>Series</span></div>
+          <div><b>10-12</b><span>Reps</span></div>
+          <div><b>75s</b><span>Descanso</span></div>
+        </div>
+      <p class="ref">📈 Última vez: Noel 35/40/45 kg (24/11) · Vicky 25/30/35 kg (18/11)</p>
+      <p class="instructions">En la Vertical Traction (o jalón al pecho), agarre algo más ancho que los hombros. Lleva los codos abajo y atrás tirando con la ESPALDA, baja el agarre hasta el pecho apretando el dorsal y sube controlado sin soltar la tensión.</p>
+      <p class="note">Nota técnica: tirón vertical, en fresco. Pecho arriba, tira con los codos hacia los bolsillos y aprieta abajo. Lleváis varias sesiones con 35/40/45: si las dos primeras salen limpias, prueba un escalón en la última (47,5-50 kg). Tu tope del 16/09 fue 47,5.</p>
+      <div class="wex">
+      <div class="whead"><div class="wname">Vertical Traction / Jalón vertical</div><div class="wacts"><button type="button" class="wrep" title="Rellenar con los pesos de la última vez">↺ Última vez</button><button type="button" class="wx" title="Vaciar este ejercicio" aria-label="Vaciar este ejercicio">✕</button></div></div>
+      <div class="wline"><span class="wwho">Noel</span><div class="wsets"><input class="win" data-name="Vertical Traction / Jalón vertical" data-who="tu" data-set="0" placeholder="35" data-prev="35"><input class="win" data-name="Vertical Traction / Jalón vertical" data-who="tu" data-set="1" placeholder="40" data-prev="40"><input class="win" data-name="Vertical Traction / Jalón vertical" data-who="tu" data-set="2" placeholder="45" data-prev="45"></div></div>
+      <div class="wline"><span class="wwho">Vicky</span><div class="wsets"><input class="win" data-name="Vertical Traction / Jalón vertical" data-who="ella" data-set="0" placeholder="25" data-prev="25"><input class="win" data-name="Vertical Traction / Jalón vertical" data-who="ella" data-set="1" placeholder="30" data-prev="30"><input class="win" data-name="Vertical Traction / Jalón vertical" data-who="ella" data-set="2" placeholder="35" data-prev="35"></div></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0861-fUBheHs.gif" alt="Cable Seated Row" loading="lazy">
+    <div class="card-body">
+      <h3>Cable Seated Row</h3>
+      <span class="tipo tipo-comp">🔒 Compuesto · haz primero</span>
+      <div class="muscles"><span>Espalda</span><span>Dorsales</span><span>Romboides</span></div>
+        <div class="prescription">
+          <div><b>3</b><span>Series</span></div>
+          <div><b>10-12</b><span>Reps</span></div>
+          <div><b>75s</b><span>Descanso</span></div>
+        </div>
+      <p class="ref">📈 Última vez: Noel 40/45/50 kg · Vicky 25/30/35 kg (18/11)</p>
+      <p class="instructions">Sentado en la polea baja, pecho arriba y espalda firme (sin encorvarte). Rema llevando los codos pegados al cuerpo hasta el abdomen, juntando las escápulas al final, y vuelve estirando sin dejar caer el peso ni redondear la espalda.</p>
+      <p class="note">Nota técnica: tirón horizontal. La fuerza sale de la ESPALDA: aprieta juntando los omóplatos y mantén el tronco quieto. 10-12 limpias, sin ir al fallo. Sube a 50 solo si el 45 sale limpio.</p>
+      <div class="wex">
+      <div class="whead"><div class="wname">Cable Seated Row</div><div class="wacts"><button type="button" class="wrep" title="Rellenar con los pesos de la última vez">↺ Última vez</button><button type="button" class="wx" title="Vaciar este ejercicio" aria-label="Vaciar este ejercicio">✕</button></div></div>
+      <div class="wline"><span class="wwho">Noel</span><div class="wsets"><input class="win" data-name="Cable Seated Row" data-who="tu" data-set="0" placeholder="40" data-prev="40"><input class="win" data-name="Cable Seated Row" data-who="tu" data-set="1" placeholder="45" data-prev="45"><input class="win" data-name="Cable Seated Row" data-who="tu" data-set="2" placeholder="50" data-prev="50"></div></div>
+      <div class="wline"><span class="wwho">Vicky</span><div class="wsets"><input class="win" data-name="Cable Seated Row" data-who="ella" data-set="0" placeholder="25" data-prev="25"><input class="win" data-name="Cable Seated Row" data-who="ella" data-set="1" placeholder="30" data-prev="30"><input class="win" data-name="Cable Seated Row" data-who="ella" data-set="2" placeholder="35" data-prev="35"></div></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="block-title">✨ Novedades de espalda + accesorios (3 series, orden flexible)</div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0581-nZZZy9m.gif" alt="Remo alto en máquina (high row)" loading="lazy">
+    <div class="card-body">
+      <h3>Remo alto en máquina (high row)</h3>
+      <span class="tipo tipo-acc">🔄 Orden flexible</span>
+      <div class="muscles"><span>Espalda alta</span><span>Dorsales</span><span>Romboides</span></div>
+        <div class="prescription">
+          <div><b>3</b><span>Series</span></div>
+          <div><b>10-12</b><span>Reps</span></div>
+          <div><b>60s</b><span>Descanso</span></div>
+        </div>
+      <p class="ref">📈 Última vez: sin historial: Noel ~25-30 kg · Vicky ~15-20 kg; apunta lo que salga</p>
+      <p class="instructions">Sentado en la máquina de remo alto con el pecho contra el apoyo. Agarra las asas y tira hacia abajo y atrás llevando los codos hacia las costillas, aprieta la espalda alta 1s y vuelve controlado sin soltar la tensión.</p>
+      <p class="note">Nota técnica: novedad: el remo alto carga la espalda alta y el dorsal desde otro ángulo que el remo bajo. Peso moderado, pecho pegado al apoyo y sin encoger los hombros hacia las orejas.</p>
+      <div class="wex">
+      <div class="whead"><div class="wname">Remo alto en máquina (high row)</div><div class="wacts"><button type="button" class="wx" title="Vaciar este ejercicio" aria-label="Vaciar este ejercicio">✕</button></div></div>
+      <div class="wline"><span class="wwho">Noel</span><div class="wsets"><input class="win" data-name="Remo alto en máquina (high row)" data-who="tu" data-set="0" placeholder="1"><input class="win" data-name="Remo alto en máquina (high row)" data-who="tu" data-set="1" placeholder="2"><input class="win" data-name="Remo alto en máquina (high row)" data-who="tu" data-set="2" placeholder="3"></div></div>
+      <div class="wline"><span class="wwho">Vicky</span><div class="wsets"><input class="win" data-name="Remo alto en máquina (high row)" data-who="ella" data-set="0" placeholder="1"><input class="win" data-name="Remo alto en máquina (high row)" data-who="ella" data-set="1" placeholder="2"><input class="win" data-name="Remo alto en máquina (high row)" data-who="ella" data-set="2" placeholder="3"></div></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0238-x69MAlq.gif" alt="Pullover en polea con brazos rectos (straight arm pulldown)" loading="lazy">
+    <div class="card-body">
+      <h3>Pullover en polea con brazos rectos (straight arm pulldown)</h3>
+      <span class="tipo tipo-acc">🔄 Orden flexible</span>
+      <div class="muscles"><span>Dorsales</span></div>
+        <div class="prescription">
+          <div><b>3</b><span>Series</span></div>
+          <div><b>12-15</b><span>Reps</span></div>
+          <div><b>50s</b><span>Descanso</span></div>
+        </div>
+      <p class="ref">📈 Última vez: sin historial: Noel 15-20 kg · Vicky 10-15 kg; apunta lo que salga</p>
+      <p class="instructions">De pie frente a la polea alta con barra o cuerda, brazos casi estirados y el tronco algo inclinado. Baja las manos en arco hasta los muslos apretando el dorsal, sin doblar los codos, y sube controlado hasta la altura de la cabeza.</p>
+      <p class="note">Nota técnica: novedad: aislamiento de dorsal con los brazos rectos para que no entre el bíceps. Peso ligero y sensación en el costado de la espalda; codos casi estirados todo el rato. Si la polea alta está pillada, déjalo para el final.</p>
+      <div class="wex">
+      <div class="whead"><div class="wname">Pullover en polea con brazos rectos (straight arm pulldown)</div><div class="wacts"><button type="button" class="wx" title="Vaciar este ejercicio" aria-label="Vaciar este ejercicio">✕</button></div></div>
+      <div class="wline"><span class="wwho">Noel</span><div class="wsets"><input class="win" data-name="Pullover en polea con brazos rectos (straight arm pulldown)" data-who="tu" data-set="0" placeholder="1"><input class="win" data-name="Pullover en polea con brazos rectos (straight arm pulldown)" data-who="tu" data-set="1" placeholder="2"><input class="win" data-name="Pullover en polea con brazos rectos (straight arm pulldown)" data-who="tu" data-set="2" placeholder="3"></div></div>
+      <div class="wline"><span class="wwho">Vicky</span><div class="wsets"><input class="win" data-name="Pullover en polea con brazos rectos (straight arm pulldown)" data-who="ella" data-set="0" placeholder="1"><input class="win" data-name="Pullover en polea con brazos rectos (straight arm pulldown)" data-who="ella" data-set="1" placeholder="2"><input class="win" data-name="Pullover en polea con brazos rectos (straight arm pulldown)" data-who="ella" data-set="2" placeholder="3"></div></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0602-myfUsKf.gif" alt="Pájaros en máquina (reverse fly)" loading="lazy">
+    <div class="card-body">
+      <h3>Pájaros en máquina (reverse fly)</h3>
+      <span class="tipo tipo-acc">🔄 Orden flexible</span>
+      <div class="muscles"><span>Deltoide posterior</span><span>Espalda alta</span></div>
+        <div class="prescription">
+          <div><b>3</b><span>Series</span></div>
+          <div><b>12-15</b><span>Reps</span></div>
+          <div><b>60s</b><span>Descanso</span></div>
+        </div>
+      <p class="ref">📈 Última vez: Noel 5/5/10 kg · Vicky 2,5/5/5 kg (18/11)</p>
+      <p class="instructions">Sentado de cara a la máquina (la dual pectoral/reverse fly), pecho contra el respaldo. Abre los brazos hacia atrás con codos ligeramente flexionados, aprieta los omóplatos 1s y vuelve controlado.</p>
+      <p class="note">Nota técnica: deltoide posterior, que da postura y complementa el tirón. Peso ligero y técnica: que trabaje el hombro/espalda alta, no el trapecio subiendo los hombros.</p>
+      <div class="wex">
+      <div class="whead"><div class="wname">Pájaros en máquina (reverse fly)</div><div class="wacts"><button type="button" class="wrep" title="Rellenar con los pesos de la última vez">↺ Última vez</button><button type="button" class="wx" title="Vaciar este ejercicio" aria-label="Vaciar este ejercicio">✕</button></div></div>
+      <div class="wline"><span class="wwho">Noel</span><div class="wsets"><input class="win" data-name="Pájaros en máquina (reverse fly)" data-who="tu" data-set="0" placeholder="5" data-prev="5"><input class="win" data-name="Pájaros en máquina (reverse fly)" data-who="tu" data-set="1" placeholder="5" data-prev="5"><input class="win" data-name="Pájaros en máquina (reverse fly)" data-who="tu" data-set="2" placeholder="10" data-prev="10"></div></div>
+      <div class="wline"><span class="wwho">Vicky</span><div class="wsets"><input class="win" data-name="Pájaros en máquina (reverse fly)" data-who="ella" data-set="0" placeholder="2,5" data-prev="2,5"><input class="win" data-name="Pájaros en máquina (reverse fly)" data-who="ella" data-set="1" placeholder="5" data-prev="5"><input class="win" data-name="Pájaros en máquina (reverse fly)" data-who="ella" data-set="2" placeholder="5" data-prev="5"></div></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0313-slDvUAU.gif" alt="Curl martillo con mancuernas" loading="lazy">
+    <div class="card-body">
+      <h3>Curl martillo con mancuernas</h3>
+      <span class="tipo tipo-acc">🔄 Orden flexible</span>
+      <div class="muscles"><span>Bíceps</span><span>Braquial</span></div>
+        <div class="prescription">
+          <div><b>3</b><span>Series</span></div>
+          <div><b>10-12</b><span>Reps</span></div>
+          <div><b>50s</b><span>Descanso</span></div>
+        </div>
+      <p class="ref">📈 Última vez: Noel 10/12/12 kg · Vicky 6/6/6 kg (mancuerna, 25/10)</p>
+      <p class="instructions">De pie o sentado con mancuernas, agarre neutro (palmas mirándose). Sube alternando o a la vez sin girar la muñeca, codos pegados al cuerpo, y baja controlado (3s). Sin balanceo del tronco.</p>
+      <p class="note">Nota técnica: bíceps y braquial. En el gym puedes cargar más que en casa (allí 6/8/8 con el curl normal). Bajada controlada y sin balanceo.</p>
+      <div class="wex">
+      <div class="whead"><div class="wname">Curl martillo con mancuernas</div><div class="wacts"><button type="button" class="wrep" title="Rellenar con los pesos de la última vez">↺ Última vez</button><button type="button" class="wx" title="Vaciar este ejercicio" aria-label="Vaciar este ejercicio">✕</button></div></div>
+      <div class="wline"><span class="wwho">Noel</span><div class="wsets"><input class="win" data-name="Curl martillo con mancuernas" data-who="tu" data-set="0" placeholder="10" data-prev="10"><input class="win" data-name="Curl martillo con mancuernas" data-who="tu" data-set="1" placeholder="12" data-prev="12"><input class="win" data-name="Curl martillo con mancuernas" data-who="tu" data-set="2" placeholder="12" data-prev="12"></div></div>
+      <div class="wline"><span class="wwho">Vicky</span><div class="wsets"><input class="win" data-name="Curl martillo con mancuernas" data-who="ella" data-set="0" placeholder="6" data-prev="6"><input class="win" data-name="Curl martillo con mancuernas" data-who="ella" data-set="1" placeholder="6" data-prev="6"><input class="win" data-name="Curl martillo con mancuernas" data-who="ella" data-set="2" placeholder="6" data-prev="6"></div></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="block-title">🔥 Core en el suelo</div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/3544-5VXmnV5.gif" alt="Plancha lateral" loading="lazy">
+    <div class="card-body">
+      <h3>Plancha lateral</h3>
+      
+      <div class="muscles"><span>Oblicuos</span><span>Core</span></div>
+        <div class="prescription">
+          <div><b>2</b><span>Series</span></div>
+          <div><b>30s por lado</b><span>Tiempo</span></div>
+          <div><b>30s</b><span>Descanso</span></div>
+        </div>
+      
+      <p class="instructions">De lado, apoyado sobre el antebrazo con el codo bajo el hombro y los pies apilados (o el de arriba un poco por delante). Eleva la cadera hasta formar una línea recta de cabeza a pies y aguanta quieto. Cambia de lado. (El GIF muestra la versión inclinada: tú, en el suelo.)</p>
+      <p class="note">Nota técnica: la plancha lateral que propusiste en lugar de los crunches de oblicuos: sin carga para la columna. Cadera arriba y cuerpo recto. Si es mucho, apoya la rodilla de abajo.</p>
+      <div class="wex">
+      <div class="whead"><div class="wname">Plancha lateral</div><div class="wacts"><button type="button" class="wx" title="Vaciar este ejercicio" aria-label="Vaciar este ejercicio">✕</button></div></div>
+      <div class="wline"><span class="wwho">Noel</span><div class="wsets"><input class="win" data-name="Plancha lateral" data-who="tu" data-set="0" placeholder="1"><input class="win" data-name="Plancha lateral" data-who="tu" data-set="1" placeholder="2"></div></div>
+      <div class="wline"><span class="wwho">Vicky</span><div class="wsets"><input class="win" data-name="Plancha lateral" data-who="ella" data-set="0" placeholder="1"><input class="win" data-name="Plancha lateral" data-who="ella" data-set="1" placeholder="2"></div></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="block-title">🔸 OPCIONALES — solo si vas bien de tiempo</div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0868-G08RZcQ.gif" alt="🔸 OPCIONAL — Curl de bíceps en polea" loading="lazy">
+    <div class="card-body">
+      <h3>🔸 OPCIONAL — Curl de bíceps en polea</h3>
+      <span class="tipo tipo-acc">🔄 Orden flexible</span>
+      <div class="muscles"><span>Bíceps</span></div>
+        <div class="prescription">
+          <div><b>2</b><span>Series</span></div>
+          <div><b>12-15</b><span>Reps</span></div>
+          <div><b>45s</b><span>Descanso</span></div>
+        </div>
+      <p class="ref">📈 Última vez: Noel 10/15 kg · Vicky 5/10 kg (01/11)</p>
+      <p class="instructions">De pie frente a la polea baja con barra o cuerda. Codos pegados al costado y quietos; flexiona subiendo hasta arriba apretando el bíceps y baja controlado (2s). No balancees el cuerpo para subir.</p>
+      <p class="note">Nota técnica: bíceps con tensión constante, solo si la polea baja está libre. OPCIONAL.</p>
+      <div class="wex">
+      <div class="whead"><div class="wname">🔸 OPCIONAL — Curl de bíceps en polea</div><div class="wacts"><button type="button" class="wrep" title="Rellenar con los pesos de la última vez">↺ Última vez</button><button type="button" class="wx" title="Vaciar este ejercicio" aria-label="Vaciar este ejercicio">✕</button></div></div>
+      <div class="wline"><span class="wwho">Noel</span><div class="wsets"><input class="win" data-name="🔸 OPCIONAL — Curl de bíceps en polea" data-who="tu" data-set="0" placeholder="10" data-prev="10"><input class="win" data-name="🔸 OPCIONAL — Curl de bíceps en polea" data-who="tu" data-set="1" placeholder="15" data-prev="15"></div></div>
+      <div class="wline"><span class="wwho">Vicky</span><div class="wsets"><input class="win" data-name="🔸 OPCIONAL — Curl de bíceps en polea" data-who="ella" data-set="0" placeholder="5" data-prev="5"><input class="win" data-name="🔸 OPCIONAL — Curl de bíceps en polea" data-who="ella" data-set="1" placeholder="10" data-prev="10"></div></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/0464-CosupLu.gif" alt="🔸 OPCIONAL — Plancha estática" loading="lazy">
+    <div class="card-body">
+      <h3>🔸 OPCIONAL — Plancha estática</h3>
+      
+      <div class="muscles"><span>Core</span><span>Abdomen</span></div>
+        <div class="prescription">
+          <div><b>2</b><span>Series</span></div>
+          <div><b>40s</b><span>Tiempo</span></div>
+          <div><b>30s</b><span>Descanso</span></div>
+        </div>
+      
+      <p class="instructions">Plancha sobre los antebrazos, codos bajo los hombros, cuerpo en línea recta de cabeza a talones. Aprieta glúteo y abdomen y aguanta quieto, sin giro (el GIF muestra una variante con giro: tú, estática).</p>
+      <p class="note">Nota técnica: tu cierre favorito, estática. Línea recta, sin dejar caer la cadera. OPCIONAL.</p>
+      <div class="wex">
+      <div class="whead"><div class="wname">🔸 OPCIONAL — Plancha estática</div><div class="wacts"><button type="button" class="wx" title="Vaciar este ejercicio" aria-label="Vaciar este ejercicio">✕</button></div></div>
+      <div class="wline"><span class="wwho">Noel</span><div class="wsets"><input class="win" data-name="🔸 OPCIONAL — Plancha estática" data-who="tu" data-set="0" placeholder="1"><input class="win" data-name="🔸 OPCIONAL — Plancha estática" data-who="tu" data-set="1" placeholder="2"></div></div>
+      <div class="wline"><span class="wwho">Vicky</span><div class="wsets"><input class="win" data-name="🔸 OPCIONAL — Plancha estática" data-who="ella" data-set="0" placeholder="1"><input class="win" data-name="🔸 OPCIONAL — Plancha estática" data-who="ella" data-set="1" placeholder="2"></div></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="block-title">🏃 Cierre en cinta</div>
+
+  <div class="card">
+    <img src="https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/main/videos/3666-rjiM4L3.gif" alt="Carrera suave en cinta" loading="lazy">
+    <div class="card-body">
+      <h3>Carrera suave en cinta</h3>
+      
+      <div class="muscles"><span>Cardio</span></div>
+        <div class="prescription">
+          <div><b>—</b><span>Series</span></div>
+          <div><b>1 km</b><span>Tiempo</span></div>
+          <div><b>-</b><span>Descanso</span></div>
+        </div>
+      
+      <p class="instructions">1 km en la cinta. Vicky: un poco más rápido que el de calentamiento. Noel: camina rápido; si el tobillo va perfecto, un tramo corto de trote suave (no más que en el calentamiento).</p>
+      <p class="note">Nota técnica: cierre fijo de la rutina. NOEL: con la molestia puntual de la excursión, todo caminando si notas cualquier cosa; apunta en las notas lo que hiciste.</p>
+      
+    </div>
+  </div>
+
+  <div class="block-title">📝 Notas del entreno</div>
+  <textarea id="wnotes" class="wnotes" rows="4" placeholder="Apunta aquí lo que quieras durante el entreno: qué ejercicio cambiasteis, cómo va el tobillo, qué no hicisteis, sensaciones… Se guarda solo y sale en el resumen."></textarea>
+
+  <div class="block-title">🧘 Vuelta a la calma</div>
+  <p class="prose">2-3 min: dorsal agarrado inclinándote, pecho en marco de puerta, bíceps con el brazo estirado a la pared y respiración lenta tras el km.</p>
+
+  <div class="block-title">📋 Resumen de pesos</div>
+  <p class="prose">Los pesos se rellenan <b>en cada ejercicio</b>, justo debajo de su descripción: una casilla por serie, en blanco lo que no hagáis. Los números en <b>gris</b> son lo que hicisteis la última vez: toca <b>↺ Última vez</b> si repetís, o escribe encima si cambia; la <b>✕</b> vacía ese ejercicio. 💾 Se <b>guarda solo</b> en este dispositivo, así que puedes salir y volver sin perder nada. Al terminar pulsa <b>Generar resumen</b>, <b>copia</b> el texto y pásaselo a COACH; luego, si quieres, <b>Borrar</b> para dejarlo limpio.</p>
+  <div class="wbtns"><button type="button" id="wgen">Generar resumen</button><button type="button" id="wcopy" hidden>Copiar</button><button type="button" id="wclear" class="wsec">Borrar</button></div>
+  <textarea id="wout" readonly hidden></textarea>
+  <script>
+(function(){
+  var fecha="2026-12-08";
+  var gen=document.getElementById('wgen'),copy=document.getElementById('wcopy'),out=document.getElementById('wout'),clr=document.getElementById('wclear');
+  if(!gen) return;
+  var KP='pw:'+fecha+'|';
+  function key(inp){return KP+inp.getAttribute('data-name')+'|'+inp.getAttribute('data-who')+'|'+inp.getAttribute('data-set');}
+  function save(inp){try{var v=(inp.value||'').trim();if(v)localStorage.setItem(key(inp),v);else localStorage.removeItem(key(inp));}catch(e){}}
+  // Restaura lo guardado en este navegador y autoguarda según se escribe (no se pierde al salir del artefacto).
+  document.querySelectorAll('.win').forEach(function(inp){
+    try{var v=localStorage.getItem(key(inp));if(v!=null&&!inp.value)inp.value=v;}catch(e){}
+    inp.addEventListener('input',function(){save(inp);});
+  });
+  // Notas libres del entreno: autoguardado en el navegador y se incluyen en el resumen.
+  var nt=document.getElementById('wnotes');
+  function nkey(){return KP+'__notas';}
+  if(nt){
+    try{var nv=localStorage.getItem(nkey());if(nv&&!nt.value)nt.value=nv;}catch(e){}
+    nt.addEventListener('input',function(){try{var v=nt.value.trim();if(v)localStorage.setItem(nkey(),nt.value);else localStorage.removeItem(nkey());}catch(e){}});
+  }
+  // Botones por ejercicio: "↺ Última vez" rellena con los pesos de la última vez; "✕" vacía el ejercicio.
+  function exInputs(btn){var w=btn.parentNode;while(w&&!(w.classList&&w.classList.contains('wex')))w=w.parentNode;return w?w.querySelectorAll('.win'):[];}
+  document.querySelectorAll('.wrep').forEach(function(b){b.addEventListener('click',function(){
+    exInputs(b).forEach(function(inp){var p=inp.getAttribute('data-prev');if(p){inp.value=p;save(inp);}});
+  });});
+  document.querySelectorAll('.wx').forEach(function(b){b.addEventListener('click',function(){
+    exInputs(b).forEach(function(inp){inp.value='';save(inp);});
+  });});
+  if(clr){
+    var armed=false,at;
+    function disarm(){armed=false;clr.textContent='Borrar';clr.classList.remove('warn');}
+    clr.addEventListener('click',function(){
+      if(!armed){armed=true;clr.textContent='¿Seguro? Pulsa otra vez';clr.classList.add('warn');at=setTimeout(disarm,3000);return;}
+      clearTimeout(at);disarm();
+      document.querySelectorAll('.win').forEach(function(inp){inp.value='';try{localStorage.removeItem(key(inp));}catch(e){}});
+      if(nt){nt.value='';try{localStorage.removeItem(nkey());}catch(e){}}
+      if(out){out.value='';out.hidden=true;}if(copy)copy.hidden=true;
+    });
+  }
+  function build(){
+    var order=[],data={};
+    document.querySelectorAll('.win').forEach(function(inp){
+      var n=inp.getAttribute('data-name'),who=inp.getAttribute('data-who'),set=+inp.getAttribute('data-set');
+      if(order.indexOf(n)<0) order.push(n);
+      data[n]=data[n]||{tu:[],ella:[]};
+      data[n][who][set]=(inp.value||'').trim();
+    });
+    var lines=['PESOS '+fecha];
+    order.forEach(function(n){
+      var tu=(data[n].tu||[]).filter(function(v){return v;}).join('/');
+      var ella=(data[n].ella||[]).filter(function(v){return v;}).join('/');
+      if(!tu&&!ella) return;
+      lines.push(n+': '+(tu||'-')+' | '+(ella||'-'));
+    });
+    var nota=nt?nt.value.trim():'';
+    if(nota){lines.push('');lines.push('NOTAS: '+nota.replace(/\r?\n/g,'\n'));}
+    return lines.length>1?lines.join('\n'):'PESOS '+fecha+' (rellena algún peso primero)';
+  }
+  gen.addEventListener('click',function(){
+    out.value=build(); out.hidden=false; copy.hidden=false;
+    out.style.height='auto'; out.style.height=(out.scrollHeight+4)+'px';
+  });
+  copy.addEventListener('click',function(){
+    out.select(); out.setSelectionRange(0,99999);
+    var done=function(){copy.textContent='¡Copiado!';setTimeout(function(){copy.textContent='Copiar';},1500);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(out.value).then(done,function(){try{document.execCommand('copy');done();}catch(e){}});}
+    else{try{document.execCommand('copy');done();}catch(e){}}
+  });
+})();</script>
+
+  <footer><b>Nota de coach:</b> Tirón en el gym: jalón y remo como base, remo alto y pullover como novedades de espalda, pájaros y martillo, y plancha lateral para el core. Los opcionales, solo si sobra tiempo, y el km final al terminar. Noel: cuéntame en las notas cómo está el tobillo tras la molestia de la excursión. Rellenad los pesos en cada ejercicio y me pasáis el resumen. ¡A darle con cabeza! 💪</footer>
+</div>
+</body>
+</html>
