@@ -1,0 +1,168 @@
+{
+  "fecha": "2026-12-10",
+  "patron": "Empuje (pecho / hombro / tríceps)",
+  "entorno": "Gimnasio con máquinas y mancuernas",
+  "tiempo": "~45-50 min de plan (en la práctica, ~1h10-1h30 con esperas)",
+  "energia": "Media",
+  "objetivo": "Definición / pérdida de grasa",
+  "acento": "#e8467c",
+  "intro": "Empuje de hoy, Noel y Vicky, con el tobillo bien. Es el empuje que cierra la rotación (empuje 2/12, pierna 4/12, tirón 8/12). Plan de 45-50 min (con esperas, lo normal es ~1h10). Estructura: 3 básicos (press de pecho, press de hombro y press inclinado), pec deck con los codos apoyados, tríceps overhead (hoy el overhead va de principal, rotando del pushdown del 2/12), plancha estática para cerrar el core y 1 km de cinta. Al final, 🔸 OPCIONALES: elevaciones laterales y el pushdown de tríceps. Cinta, con el tobillo bien: un poco más de trote que el 2/12 (~3 min de trote suave al calentar, en lugar de 1,5-2), y el resto caminando rápido hasta completar el km; Vicky, 1 km a trote suave. Formato gym: SERIES de cada ejercicio seguidas (con su descanso) antes de pasar al siguiente. Los básicos primero, en fresco; los accesorios se reordenan si hay cola. Pesos en cada ejercicio; en las notas, cómo va el tobillo y cuánto trotaste.",
+  "calentamiento": "1 km en la cinta (8-10 min). Vicky: 1 km a trote suave. Noel: camina rápido 2-3 min, trota suave ~3 minutos (un poco más que el 2/12) y acaba caminando hasta completar el km. Si el tobillo avisa, todo caminando. Después, movilidad de hombro (círculos, rotaciones con goma o mancuernas muy ligeras) y 1-2 series de aproximación ligeras en el press de pecho.",
+  "bloques": [
+    {
+      "titulo": "🏋️ Básicos (3 series cada uno)",
+      "ejercicios": [
+        {
+          "id": "0577",
+          "series": "3",
+          "reps": "10-12",
+          "descanso": "75s",
+          "tipo": "compuesto",
+          "referencia": "Noel 40/45/50 kg · Vicky 17,5/25/30 kg (2/12)",
+          "musculos": [
+            "Pecho",
+            "Tríceps",
+            "Hombro anterior"
+          ],
+          "instruccion": "Sentado en la máquina de press de pecho, espalda pegada al respaldo y agarres a la altura del pecho. Empuja hasta casi estirar (sin bloquear de golpe) y vuelve controlado notando el pecho, con las escápulas retraídas.",
+          "nota": "empuje de pecho, en fresco. Llevais 4 sesiones iguales: si las dos primeras series salen limpias, hoy probad un escalón en la última (Noel 52,5 · Vicky 32,5). Vicky: muñeca recta; si molesta, pasa al pec deck."
+        },
+        {
+          "id": "0426",
+          "nombre": "Press de hombro sentado con mancuernas",
+          "series": "3",
+          "reps": "10-12",
+          "descanso": "70s",
+          "tipo": "compuesto",
+          "referencia": "Noel 8/10/12 kg · Vicky 6/8/10 kg (mancuerna, 2/12)",
+          "musculos": [
+            "Hombro",
+            "Tríceps"
+          ],
+          "instruccion": "Sentado en un banco con respaldo casi vertical (~85-90°), mancuernas a la altura de los hombros y palmas al frente. Empuja arriba sin bloquear del todo ni arquear la lumbar, y baja controlado hasta los hombros. Abdomen apretado.",
+          "nota": "empuje vertical, el hombro frontal con peso. Mismos pesos las dos últimas veces: si el 12 y el 10 salen limpios, subid un escalón en la última serie."
+        },
+        {
+          "id": "0314",
+          "nombre": "Press inclinado con mancuernas",
+          "series": "3",
+          "reps": "10-12",
+          "descanso": "75s",
+          "tipo": "compuesto",
+          "referencia": "Noel 10/14 kg · Vicky 10/12 kg (mancuerna, 2/12, 2 series)",
+          "musculos": [
+            "Pecho superior",
+            "Hombro anterior",
+            "Tríceps"
+          ],
+          "instruccion": "En un banco inclinado (~30°), mancuernas a la altura del pecho con codos a ~45°. Empuja hacia arriba juntando ligeramente las mancuernas sin chocarlas y baja controlado hasta notar el estiramiento del pecho.",
+          "nota": "pecho alto. El 2/12 hicisteis 2 series (Noel 10 y 14): hoy 3, empezando por el 10-12 y subiendo si va fácil. Banco a 30°."
+        }
+      ]
+    },
+    {
+      "titulo": "✨ Accesorios (3 series, orden flexible)",
+      "ejercicios": [
+        {
+          "id": "0596",
+          "nombre": "Pec deck (apoyando los codos)",
+          "series": "3",
+          "reps": "12-15",
+          "descanso": "60s",
+          "tipo": "accesorio",
+          "referencia": "Noel 20/25/27,5 kg · Vicky 10/15/17,5 kg (con los codos apoyados, 2/12)",
+          "musculos": [
+            "Pecho"
+          ],
+          "instruccion": "Sentado con la espalda apoyada, el brazo encogido con el codo a la altura del hombro, el antebrazo hacia arriba y el codo apoyado en la almohadilla. Junta los codos delante del pecho apretando 1s y vuelve lento sin soltar el peso de golpe.",
+          "nota": "aislamiento de pecho para rematar, en tu versión con los codos apoyados. Pausa de 1s al cerrar y bajada de 2-3s. Si sube a 12-15 limpios, probad un escalón.",
+          "peso_id": "0596c"
+        },
+        {
+          "id": "0194",
+          "nombre": "Tríceps overhead en polea (cabeza larga)",
+          "series": "3",
+          "reps": "12-15",
+          "descanso": "50s",
+          "tipo": "accesorio",
+          "referencia": "Noel 12,5/15 kg · Vicky 5/7,5 kg (overhead, 18/11)",
+          "musculos": [
+            "Tríceps"
+          ],
+          "instruccion": "De espaldas a la polea (cuerda), brazos por encima de la cabeza y codos apuntando al techo y quietos. Extiende los codos hasta estirar del todo, aprieta el tríceps y vuelve controlado sin abrir los codos.",
+          "nota": "tríceps overhead, la cabeza larga: hoy de principal, rotando del pushdown del 2/12. Codos quietos y apuntando al techo; pesa menos que el pushdown. Si el peso de la otra vez va fácil, un escalón."
+        }
+      ]
+    },
+    {
+      "titulo": "🔥 Core en el suelo",
+      "ejercicios": [
+        {
+          "id": "0464",
+          "nombre": "Plancha estática",
+          "series": "2",
+          "tiempo": "40s",
+          "descanso": "30s",
+          "musculos": [
+            "Core",
+            "Abdomen"
+          ],
+          "instruccion": "Plancha sobre los antebrazos, codos bajo los hombros, cuerpo en línea recta de cabeza a talones. Aprieta glúteo y abdomen y aguanta quieto, sin giro (el GIF muestra una variante con giro: tú, estática).",
+          "nota": "cierre de core isométrico, tu favorita para terminar. Línea recta, sin dejar caer la cadera. Si te sobra, 45-50s."
+        }
+      ]
+    },
+    {
+      "titulo": "🔸 OPCIONALES — solo si vais bien de tiempo (2 series cada uno)",
+      "ejercicios": [
+        {
+          "id": "0334",
+          "nombre": "🔸 OPCIONAL — Elevaciones laterales con mancuernas",
+          "series": "2",
+          "reps": "12-15",
+          "descanso": "45s",
+          "tipo": "accesorio",
+          "referencia": "Noel 6/6/7 kg · Vicky 4/4/4 kg (mancuerna, 24/11)",
+          "musculos": [
+            "Hombro lateral"
+          ],
+          "instruccion": "De pie, mancuernas a los lados, codos ligeramente flexionados. Sube los brazos en abanico hasta la altura de los hombros (meñique un pelín arriba) y baja lento, sin balanceo.",
+          "nota": "deltoide lateral, para la anchura del hombro. 12-15 limpias mejor que impulso. OPCIONAL."
+        },
+        {
+          "id": "0201",
+          "nombre": "🔸 OPCIONAL — Tríceps en pushdown (polea alta)",
+          "series": "2",
+          "reps": "12-15",
+          "descanso": "50s",
+          "tipo": "accesorio",
+          "referencia": "Noel 15/15/16 kg · Vicky 12,5/12,5/12,5 kg (pushdown, 2/12)",
+          "musculos": [
+            "Tríceps"
+          ],
+          "instruccion": "De pie frente a la polea alta con cuerda o barra. Codos pegados al costado y quietos; empuja hacia abajo estirando los codos del todo, aprieta el tríceps 1s y sube controlado sin separar los codos del cuerpo.",
+          "nota": "pushdown, hacia abajo, el que hicisteis el 2/12; hoy de opcional. OPCIONAL."
+        }
+      ]
+    },
+    {
+      "titulo": "🏃 Cierre en cinta",
+      "ejercicios": [
+        {
+          "id": "3666",
+          "nombre": "Carrera en cinta",
+          "tiempo": "1 km",
+          "descanso": "-",
+          "musculos": [
+            "Cardio"
+          ],
+          "instruccion": "1 km en la cinta. Vicky: un poco más rápido que el de calentamiento. Noel: camina rápido y, con el tobillo bien, trota suave los últimos 3 minutos; si notas cualquier molestia, todo caminando.",
+          "nota": "cierre fijo de la rutina. Noel: subimos el trote poco a poco; apunta en las notas cuánto trotaste en total."
+        }
+      ]
+    }
+  ],
+  "vuelta_calma": "2-3 min: pecho en marco de puerta, hombro cruzado, tríceps por encima de la cabeza y respiración lenta tras el km.",
+  "cierre": "Empuje de hoy: pecho, hombro e inclinado como básicos, pec deck con los codos, tríceps overhead y plancha estática para cerrar. Los opcionales solo si sobra tiempo, y el km final al terminar. Noel: cuéntame en las notas cuánto trotaste y cómo va el tobillo. Rellenad los pesos en cada ejercicio y me pasáis el resumen. ¡A darle con cabeza! 💪",
+  "notas_extra": "Jueves 10/12, Noel+Vicky, gym, energia media, tobillo bien (Noel). Empuje: 0577, 0426, 0314, pec deck codos (0596 con peso_id 0596c), overhead 0194 principal; opcionales laterales 0334 y pushdown 0201; plancha estatica 0464; km cinta (Noel trote ~3 min al calentar). Rotacion: empuje 2/12, pierna 4/12, tiron 8/12. Pedir notas del tobillo/trote."
+}
