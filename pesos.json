@@ -141,6 +141,11 @@
         "fecha": "2026-12-02",
         "tu": "40/45/50 kg",
         "ella": "17,5/25/30 kg"
+      },
+      {
+        "fecha": "2026-12-10",
+        "tu": "42,5/47,5/52,5 kg",
+        "ella": "22,5/27,5/32,5 kg"
       }
     ],
     "0314": [
@@ -163,6 +168,11 @@
         "fecha": "2026-12-02",
         "tu": "10/14 kg (mancuerna)",
         "ella": "10/12 kg (mancuerna)"
+      },
+      {
+        "fecha": "2026-12-10",
+        "tu": "12/14/14 kg (mancuerna)",
+        "ella": "10/12 kg (mancuerna) + intento con 14 kg: solo 3 repeticiones"
       }
     ],
     "0426": [
@@ -214,6 +224,11 @@
       {
         "fecha": "2026-12-02",
         "tu": "8/10/12 kg (mancuerna)",
+        "ella": "6/8/10 kg (mancuerna)"
+      },
+      {
+        "fecha": "2026-12-10",
+        "tu": "8/10/12,5 kg (mancuerna)",
         "ella": "6/8/10 kg (mancuerna)"
       }
     ],
@@ -283,6 +298,11 @@
       {
         "fecha": "2026-11-18",
         "tu": "12,5/15 kg (overhead, polea)",
+        "ella": "5/7,5 kg (overhead, polea)"
+      },
+      {
+        "fecha": "2026-12-10",
+        "tu": "10/15/15 kg (overhead, polea)",
         "ella": "5/7,5 kg (overhead, polea)"
       }
     ],
@@ -885,6 +905,11 @@
       },
       {
         "fecha": "2026-12-02",
+        "tu": "20/25/27,5 kg (codos apoyados)",
+        "ella": "10/15/17,5 kg (codos apoyados)"
+      },
+      {
+        "fecha": "2026-12-10",
         "tu": "20/25/27,5 kg (codos apoyados)",
         "ella": "10/15/17,5 kg (codos apoyados)"
       }
