@@ -31,7 +31,7 @@ const META = {
   '0043': ['Back squat (barra libre)', 'Pierna'], '0085': ['Peso muerto rumano', 'Pierna'], '0739': ['Prensa 45°', 'Pierna'],
   '0585': ['Extensión de cuádriceps', 'Pierna'], '0586': ['Curl femoral tumbado', 'Pierna'], '0599': ['Curl femoral sentado (máquina)', 'Pierna'], '1459': ['Peso muerto rumano', 'Pierna'], '0605': ['Gemelo de pie', 'Pierna'],
   '1409': ['Hip thrust / puente de glúteo', 'Pierna'], '0597': ['Abducción sentado (abrir)', 'Pierna'], '0598': ['Aducción sentado (cerrar)', 'Pierna'],
-  '0549': ['Kettlebell swing (ruso)', 'Pierna'], '1760': ['Sentadilla goblet con mancuerna', 'Pierna'], '0381': ['Zancada hacia atrás (peso corporal, repeticiones)', 'Pierna'], '0381m': ['Zancada hacia atrás con mancuerna', 'Pierna'], '1459d': ['Peso muerto rumano con mancuernas', 'Pierna'],
+  '0549': ['Kettlebell swing (ruso)', 'Pierna'], '1760': ['Sentadilla goblet con mancuerna', 'Pierna'], '0381': ['Zancada hacia atrás (peso corporal, repeticiones)', 'Pierna'], '2368': ['Sentadilla búlgara (peso corporal, repeticiones)', 'Pierna'], '0381m': ['Zancada hacia atrás con mancuerna', 'Pierna'], '1459d': ['Peso muerto rumano con mancuernas', 'Pierna'],
   '0274': ['Crunch con peso (balón/disco)', 'Core'],
   '0652': ['Dominadas (repeticiones)', 'Tirón'], '0498': ['Remo TRX (repeticiones)', 'Tirón'], '0292': ['Remo a una mano con mancuerna', 'Tirón'],
   '0383': ['Pájaros con mancuernas', 'Tirón'], '0294': ['Curl de bíceps con mancuernas', 'Tirón'],
