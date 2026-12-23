@@ -1,0 +1,202 @@
+{
+  "fecha": "2026-12-04-pierna",
+  "patron": "Pierna — progresión poco a poco (Noel solo)",
+  "entorno": "Gimnasio con máquinas y mancuernas",
+  "tiempo": "~45-50 min de plan (en la práctica, ~1h10 con esperas)",
+  "energia": "Media",
+  "objetivo": "Definición / pérdida de grasa",
+  "acento": "#ff7a3d",
+  "intro": "Pierna de hoy, tú solo. Segunda pierna tras el alta del fisio (la primera fue el 28/11, sin molestias ni durante ni al trotar el 2/12). Vamos con la progresión que acordamos: MUY poco a poco, escalones pequeños. Misma estructura que el 28/11, para poder comparar y subir poco: prensa, peso muerto rumano con barra, hip thrust, extensión, curl sentado y abducción, más plancha estática. Hoy el escalón es pequeño: +5 o +10 kg en lo que fue limpio, y solo si va todo bien; si algo molesta (no si solo cansa), vuelves al peso del 28/11 o paras. Siguen fuera sentadilla, zancadas y gemelo hasta que tú digas. Plan de 45-50 min (con esperas, lo normal es ~1h10). Entre los básicos y las máquinas, un 🔸 OPCIONAL: zancada hacia atrás con el peso corporal, para ir testeando el tobillo (2 series de 8 por pierna, rango corto, cerca de un apoyo). Al final, 2 🔸 OPCIONALES más (aducción y plancha lateral) solo si vas bien de tiempo. Formato gym: SERIES de cada ejercicio seguidas (con su descanso) antes de pasar al siguiente. Prensa y peso muerto primero, en fresco; las máquinas se reordenan si hay cola. Pesos en cada ejercicio; en las notas, cómo va el tobillo y cuánto trotaste.",
+  "calentamiento": "1 km en la cinta (8-10 min): camina rápido 2-3 min, trota suave unos 3 minutos (un poco más que el 2/12, que fueron 1,5-2) y acaba caminando hasta completar el kilómetro. Si el tobillo avisa, lo dejas en caminata. Después, movilidad de cadera y tobillo (círculos, 10 sentadillas al aire sin peso, puentes de glúteo) y 1-2 series de aproximación en la prensa y en el peso muerto con la barra sola.",
+  "bloques": [
+    {
+      "titulo": "🏋️ Pierna: básicos (3 series cada ejercicio)",
+      "ejercicios": [
+        {
+          "id": "0739",
+          "nombre": "Prensa 45°",
+          "series": "3",
+          "reps": "10-12",
+          "descanso": "90s",
+          "tipo": "compuesto",
+          "referencia": "Noel 40/60/80 kg (28/11)",
+          "musculos": [
+            "Cuádriceps",
+            "Glúteos"
+          ],
+          "instruccion": "Sentado en la prensa a 45°, espalda y cadera pegadas al respaldo, pies a la anchura de hombros y planos en la plataforma. Empuja con toda la planta sin bloquear las rodillas de golpe y baja controlado a un rango cómodo.",
+          "nota": "el 28/11 hiciste 40/60/80 sin molestias. Hoy, escalón pequeño: repite 40/60/80 o sube solo la última serie a 90 kg si todo va perfecto. Pie plano, rango cómodo, sin que el talón se levante."
+        },
+        {
+          "id": "1459",
+          "nombre": "Peso muerto rumano con barra",
+          "series": "3",
+          "reps": "10-12",
+          "descanso": "75s",
+          "tipo": "compuesto",
+          "referencia": "Noel 20/40/50 kg (barra, peso total con la barra, 28/11)",
+          "musculos": [
+            "Isquiotibiales",
+            "Glúteos",
+            "Espalda baja"
+          ],
+          "instruccion": "De pie con la barra por delante de los muslos, rodillas casi rectas y fijas. Lleva la CADERA atrás bajando el tronco con la espalda recta hasta notar el estiramiento del isquio, y sube apretando glúteo. Bisagra de cadera, no sentadilla.",
+          "nota": "el 28/11: 20/40/50. Hoy repite o sube un escalón en la última serie (55-60 kg total). Espalda recta, baja lento (3s)."
+        },
+        {
+          "id": "1409",
+          "nombre": "Hip thrust con barra",
+          "series": "3",
+          "reps": "10-12",
+          "descanso": "75s",
+          "tipo": "compuesto",
+          "referencia": "Noel 15/15/25 kg (28/11)",
+          "musculos": [
+            "Glúteos",
+            "Isquiotibiales"
+          ],
+          "instruccion": "Espalda alta apoyada en un banco, barra sobre la cadera (con protección). Pies a la anchura de la cadera. Empuja la cadera hacia arriba hasta alinear tronco y muslos, aprieta el glúteo 1s arriba y baja controlado.",
+          "nota": "glúteo. El 28/11 llegaste a 25 kg en la última serie sin molestia: hoy 15/20/25 (más ordenado) o repite. Mentón al pecho, costillas abajo, sin arquear la lumbar arriba."
+        }
+      ]
+    },
+    {
+      "titulo": "🔸 OPCIONAL — Test de tobillo (después de los básicos, antes de las máquinas)",
+      "ejercicios": [
+        {
+          "id": "0381",
+          "nombre": "🔸 OPCIONAL — Zancada hacia atrás (peso corporal)",
+          "series": "2",
+          "reps": "8 por pierna",
+          "descanso": "60s",
+          "tipo": "accesorio",
+          "referencia": "sin historial: peso corporal (sin mancuernas), rango corto",
+          "musculos": [
+            "Cuádriceps",
+            "Glúteos",
+            "Isquiotibiales"
+          ],
+          "instruccion": "De pie, cerca de un apoyo (rack, Smith o pared) por si pierdes el equilibrio. Da un paso largo hacia ATRÁS y baja la rodilla de atrás hacia el suelo sin llegar a tocarlo, con el tronco recto y el peso sobre el pie de delante (pie plano, talón en el suelo). Empuja con el pie de delante para volver a la posición inicial. El GIF lleva mancuernas: tú, sin peso.",
+          "nota": "el test de tobillo de hoy, la versión más amable de las zancadas: el pie de delante se queda plantado y el de atrás solo apoya la punta. Rango corto (baja solo hasta donde vayas cómodo) y control en la bajada. Fíjate si una pierna se nota distinta a la otra o si el tobillo avisa al bajar. Si molesta, paras; si todo va bien, la búlgara, en 1-2 sesiones. OPCIONAL."
+        }
+      ]
+    },
+    {
+      "titulo": "🏋️ Pierna: máquinas (3 series cada ejercicio)",
+      "ejercicios": [
+        {
+          "id": "0585",
+          "nombre": "Extensión de cuádriceps",
+          "series": "3",
+          "reps": "12-15",
+          "descanso": "60s",
+          "tipo": "accesorio",
+          "referencia": "Noel 20/25/30 kg (28/11)",
+          "musculos": [
+            "Cuádriceps"
+          ],
+          "instruccion": "Sentado, espalda apoyada, el rodillo por encima de los tobillos. Extiende las rodillas subiendo el peso, aprieta el cuádriceps arriba 1s y baja lento (2-3s).",
+          "nota": "cuádriceps sin tocar el tobillo. Contracción arriba y bajada lenta. Llevas muchas sesiones con 20/25/30: si sale limpio, prueba 32,5 o 35 en la última serie."
+        },
+        {
+          "id": "0599",
+          "nombre": "Curl femoral sentado (máquina)",
+          "series": "3",
+          "reps": "12-15",
+          "descanso": "60s",
+          "tipo": "accesorio",
+          "referencia": "Noel 22,5/32,5/35 kg (28/11)",
+          "musculos": [
+            "Isquiotibiales"
+          ],
+          "instruccion": "Sentado en la máquina con la espalda apoyada, el rodillo sobre la parte baja de las pantorrillas y el cojín bloqueando los muslos. Flexiona las rodillas llevando los talones hacia abajo y atrás, aprieta el isquio 1s y vuelve lento sin soltar el peso de golpe.",
+          "nota": "isquio en máquina sentada. Con el peso muerto ya tienes isquio: no vayas al límite. Controla la subida del peso (2-3s)."
+        },
+        {
+          "id": "0597",
+          "nombre": "Abducción sentado",
+          "series": "3",
+          "reps": "15-20",
+          "descanso": "45s",
+          "tipo": "accesorio",
+          "referencia": "Noel 40/45/47,5 kg (28/11)",
+          "musculos": [
+            "Glúteos",
+            "Abductores"
+          ],
+          "instruccion": "Sentado con la espalda apoyada, abre las piernas empujando contra las almohadillas todo lo que puedas, pausa apretando el glúteo lateral 1s al final y junta lento.",
+          "nota": "glúteo medio. Inclínate un pelín hacia delante para notarlo más. Series altas buscando el ardor."
+        }
+      ]
+    },
+    {
+      "titulo": "🔥 Core en el suelo",
+      "ejercicios": [
+        {
+          "id": "0464",
+          "nombre": "Plancha estática",
+          "series": "2",
+          "tiempo": "40s",
+          "descanso": "30s",
+          "musculos": [
+            "Core",
+            "Abdomen"
+          ],
+          "instruccion": "Plancha sobre los antebrazos, codos bajo los hombros, cuerpo en línea recta de cabeza a talones. Aprieta glúteo y abdomen y aguanta quieto, sin giro (el GIF muestra una variante con giro: tú, estática).",
+          "nota": "tu cierre de core favorito, estática. Línea recta, sin dejar caer la cadera. Si te sobra, 45-50s."
+        }
+      ]
+    },
+    {
+      "titulo": "🔸 OPCIONALES — solo si vas bien de tiempo",
+      "ejercicios": [
+        {
+          "id": "0598",
+          "nombre": "🔸 OPCIONAL — Aducción sentado",
+          "series": "2",
+          "reps": "15-20",
+          "descanso": "45s",
+          "tipo": "accesorio",
+          "referencia": "Noel 30/35 kg (28/11)",
+          "musculos": [
+            "Aductores"
+          ],
+          "instruccion": "Sentado con la espalda apoyada y las piernas abiertas contra las almohadillas. Junta las piernas apretando la cara interna del muslo, pausa 1s y abre lento sin dejar caer el peso.",
+          "nota": "aductores, el complemento de la abducción. Controla la apertura. OPCIONAL."
+        },
+        {
+          "id": "3544",
+          "nombre": "🔸 OPCIONAL — Plancha lateral",
+          "series": "2",
+          "tiempo": "30s por lado",
+          "descanso": "30s",
+          "musculos": [
+            "Oblicuos",
+            "Core"
+          ],
+          "instruccion": "De lado, apoyado sobre el antebrazo con el codo bajo el hombro y los pies apilados. Eleva la cadera hasta formar una línea recta de cabeza a pies y aguanta quieto. Cambia de lado. (El GIF muestra la versión inclinada: tú, en el suelo.)",
+          "nota": "oblicuos sin carga para la columna. Si es mucho, apoya la rodilla de abajo. OPCIONAL."
+        }
+      ]
+    },
+    {
+      "titulo": "🏃 Cierre en cinta",
+      "ejercicios": [
+        {
+          "id": "3666",
+          "nombre": "Carrera suave en cinta",
+          "tiempo": "1 km",
+          "descanso": "-",
+          "musculos": [
+            "Cardio"
+          ],
+          "instruccion": "1 km en la cinta: camina rápido y, si el tobillo va bien y las piernas lo permiten, trota suave los últimos 2-3 minutos. Sin forzar.",
+          "nota": "cierre fijo de la rutina. Con las piernas cansadas tras la pierna, hazlo todo caminando si lo notas. Apunta en las notas cuánto trotaste."
+        }
+      ]
+    }
+  ],
+  "vuelta_calma": "3 min: cuádriceps de pie apoyado a la pared, isquios sentado, glúteo en figura-4 tumbado y aductores sentado. Tus ejercicios de tobillo del fisio, con calma, y fíjate en cómo notas el tobillo.",
+  "cierre": "Pierna de hoy: segunda tras el alta, con escalones pequeños sobre el 28/11 (prensa, peso muerto, hip thrust, máquinas y plancha). Si algo molesta, vuelves al peso anterior. Cuéntame en las notas cuánto trotaste y cómo está el tobillo, y mañana o pasado, si notas algo. Rellena los pesos en cada ejercicio y me pasas el resumen. ¡A darle con cabeza! 💪",
+  "notas_extra": "Viernes 4/12, Noel SOLO, gym, PIERNA (Noel dice que hoy toca pierna 'que no hice'; la anterior fue el 28/11). Energia asumida media. Escalon pequeño sobre el 28/11. El tiron del 4/12 (sessions/2026-12-04) queda pendiente. Cinta: trote ~3 min al calentar + km final caminando/trote suave. ANADIDO opcional: zancada hacia atras peso corporal 0381 (GIF con mancuernas, nombre override), entre basicos y maquinas, a peticion de Noel (test de tobillo). Bulgara en 1-2 sesiones si va bien. REALIZADO 4/12: prensa 40/80/100, RDL barra 20/40/60, hip thrust 15/25/25, zancada atras peso corporal 10 reps/pierna x2 (opcional hecha), extension 20/25/30, curl sentado 25/30/35, abduccion 42,5/45/47,5, aduccion 30/35. NO mencionados: plancha estatica, plancha lateral, km de cinta/trote y estado del tobillo. ACLARADO por Noel: planchas y cinta final NO hechas por cansancio/tiempo (ya llevaba mucho rato). Tobillo sin molestias durante todo el entreno (pendiente confirmar el 5/12). Subio la prensa +20 por sentirse bien; los 100 kg le costaron (cuadriceps desentrenados): proximo dia REPETIR 40/80/100, no subir."
+}

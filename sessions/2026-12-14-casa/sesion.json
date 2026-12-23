@@ -1,0 +1,132 @@
+{
+  "fecha": "2026-12-14-casa",
+  "patron": "Full Body en casa — circuito con cardio (Noel solo)",
+  "entorno": "Casa — mancuernas (una sola hasta ~20 kg), kettlebell 8 kg, TRX, barra de dominadas, gomas, sillas y esterilla",
+  "tiempo": "~30-35 min en total (calentamiento incluido)",
+  "energia": "Media",
+  "objetivo": "Definición / pérdida de grasa + más cardio",
+  "acento": "#ff7a3d",
+  "intro": "Circuito de cuerpo entero en casa para Noel, con más cardio, como querías. FORMATO CIRCUITO — importante: haz UN PASE COMPLETO de los 6 ejercicios en orden (1→6), uno detrás de otro con poco descanso; al acabar el 6º, descansas 60-75 s y repites el circuito entero. Son 4 VUELTAS A TODO en total (3 si vas flojo, 5 si vas sobrado). NO hagas las 4 rondas del primer ejercicio seguidas: es vuelta completa, y otra, y otra. Cubre pierna (sentadilla goblet), empuje (flexiones), cardio (burpees sin salto, kettlebell swing y escalador) y tirón (remo TRX). Por el tobillo (que notas 'algo' pero sin dolor): SIN saltos ni comba hoy; la sentadilla va con poco peso, rango cómodo y bajada lenta, y los burpees sin salto. Si algo MOLESTA (no que canse), paras ese ejercicio y lo sustituyes. Ritmo sostenible: que la vuelta 4 se parezca a la 1. En el registrador, apunta el PESO de la sentadilla y el swing, y las REPETICIONES que salgan del resto, vuelta a vuelta.",
+  "calentamiento": "5 min SIN impacto (en casa no hay cinta): 10 círculos de brazos adelante y atrás · 12 puentes de glúteo suaves en la esterilla · 10 rotaciones de cadera por lado · círculos de tobillo (10 por lado) · 10 sentadillas al aire sin peso, con rango cómodo. Y tus ejercicios de tobillo del fisio, si te toca hoy: este es buen momento.",
+  "bloques": [
+    {
+      "titulo": "🔁 CIRCUITO — 4 VUELTAS a todo el bloque (pase completo 1→6, repetir ×4), descanso 60-75s entre vueltas",
+      "ejercicios": [
+        {
+          "id": "1760",
+          "nombre": "Sentadilla goblet con mancuerna",
+          "series": "4 vueltas",
+          "reps": "10",
+          "descanso": "encadenado",
+          "tipo": "compuesto",
+          "referencia": "sin historial: empieza con ~10-12 kg (una sola mancuerna) y apunta lo que uses",
+          "musculos": [
+            "Cuádriceps",
+            "Glúteos"
+          ],
+          "instruccion": "De pie con los pies a la anchura de los hombros, sujeta UNA mancuerna contra el pecho con las dos manos. Baja flexionando rodillas y cadera hasta donde vayas cómodo (rango corto al principio), con el pecho arriba y los talones en el suelo, y sube empujando con toda la planta.",
+          "nota": "pierna y toma de contacto con el tobillo, el primero para hacerlo en fresco. Bajada lenta (3s), rango cómodo, talones SIEMPRE en el suelo. Con una sola mancuerna puedes subir hasta ~20 kg más adelante, pero hoy ligero: los cuádriceps llevan tiempo desentrenados y el tobillo avisa 'algo'. Si molesta al bajar, reduce el rango."
+        },
+        {
+          "id": "0662",
+          "nombre": "Flexiones",
+          "series": "4 vueltas",
+          "reps": "12",
+          "descanso": "encadenado",
+          "tipo": "compuesto",
+          "referencia": "sin registro: apunta las reps de cada vuelta",
+          "musculos": [
+            "Pecho",
+            "Tríceps",
+            "Hombro"
+          ],
+          "instruccion": "Manos algo más anchas que los hombros, cuerpo en línea recta de cabeza a talones. Baja el pecho al suelo con los codos a ~45° y empuja. Si el ritmo aprieta, apoya las rodillas manteniendo la línea.",
+          "nota": "empuje de pecho. Línea recta apretando abdomen y glúteo. Si te sobran, pies en una silla para inclinarlas; si te falta, rodillas."
+        },
+        {
+          "id": "1160",
+          "nombre": "Burpees sin salto",
+          "series": "4 vueltas",
+          "reps": "6",
+          "descanso": "encadenado",
+          "tipo": "accesorio",
+          "referencia": "sin registro: los burpees sin salto ya te han ido bien con el tobillo",
+          "musculos": [
+            "Cuerpo entero",
+            "Cardio"
+          ],
+          "instruccion": "De pie, baja a la posición de plancha apoyando las manos (da un paso atrás con cada pie, sin saltar), haz una flexión (opcional), vuelve con un paso hasta las manos y ponte de pie sin salto, subiendo los brazos. Ritmo constante.",
+          "nota": "el cardio principal. SIN salto en ningún momento: pasos hacia atrás y hacia delante, y levantarte sin impulso. El GIF lleva salto; tú, sin él. 6 por vuelta, a ritmo sostenible."
+        },
+        {
+          "id": "0498",
+          "nombre": "Remo TRX (en suspensión)",
+          "series": "4 vueltas",
+          "reps": "12",
+          "descanso": "encadenado",
+          "tipo": "compuesto",
+          "referencia": "12/12/12 reps (1/12)",
+          "musculos": [
+            "Espalda",
+            "Dorsales",
+            "Bíceps"
+          ],
+          "instruccion": "Sujeta las asas del TRX, camina los pies hacia delante y déjate caer atrás con el cuerpo en línea recta (cuanto más horizontal, más difícil). Tira llevando el pecho hacia las asas con los codos pegados al cuerpo, aprieta la espalda arriba y baja controlado sin perder la línea del cuerpo.",
+          "nota": "tu tirón horizontal, que equilibra las flexiones. Con 12 en 1/12 sin problema: si te sobra, inclínate un poco más. Tira con los codos, no con las manos."
+        },
+        {
+          "id": "0549",
+          "nombre": "Kettlebell swing (8 kg)",
+          "series": "4 vueltas",
+          "reps": "15",
+          "descanso": "encadenado",
+          "tipo": "accesorio",
+          "referencia": "8 kg (la de casa); en el box has usado 16 kg",
+          "musculos": [
+            "Glúteos",
+            "Isquiotibiales",
+            "Espalda baja"
+          ],
+          "instruccion": "De pie, pies algo más anchos que los hombros, kettlebell con las dos manos. Lleva la cadera atrás (bisagra, no sentadilla) y lanza la kettlebell hacia delante hasta la altura del pecho empujando con la cadera; deja que vuelva entre las piernas y repite.",
+          "nota": "cardio y cadena posterior sin impacto en el pie (el pie no se despega). La fuerza sale de la CADERA, no de los brazos. Espalda recta siempre. Si 8 kg se te queda corto, es porque es cardio: sube las repeticiones a 20."
+        },
+        {
+          "id": "0630",
+          "nombre": "Escalador lento (mountain climber)",
+          "series": "4 vueltas",
+          "reps": "20 (10 por pierna)",
+          "descanso": "fin de vuelta",
+          "tipo": "accesorio",
+          "referencia": "sin registro: apunta las reps",
+          "musculos": [
+            "Core",
+            "Cardio"
+          ],
+          "instruccion": "En posición de plancha alta con las manos bajo los hombros y el cuerpo recto, lleva una rodilla al pecho y alterna a ritmo controlado. Cadera baja, sin saltar ni rebotar.",
+          "nota": "cardio y core para cerrar la vuelta. Ritmo controlado, sin saltar: los dedos de los pies apoyan pero no hay impacto. Si el tobillo lo nota, hazlo sobre una silla o con las manos elevadas. Cierre del circuito."
+        }
+      ]
+    },
+    {
+      "titulo": "🔸 OPCIONAL — core para cerrar (solo si te sobra tiempo y ganas)",
+      "ejercicios": [
+        {
+          "id": "0464",
+          "nombre": "🔸 OPCIONAL — Plancha estática",
+          "series": "2",
+          "tiempo": "40s",
+          "descanso": "30s",
+          "musculos": [
+            "Core",
+            "Abdomen"
+          ],
+          "instruccion": "Plancha sobre los antebrazos, codos bajo los hombros, cuerpo en línea recta de cabeza a talones. Aprieta glúteo y abdomen y aguanta quieto, sin giro (el GIF muestra una variante con giro: tú, estática).",
+          "nota": "tu cierre de core favorito, estática. Línea recta, sin dejar caer la cadera. OPCIONAL."
+        }
+      ]
+    }
+  ],
+  "vuelta_calma": "3-4 min de estiramientos en la esterilla: cuádriceps de pie, isquios, glúteo (figura-4), pecho en el marco de la puerta y dorsal colgado de la barra. Respira hondo. Y tus ejercicios de tobillo del fisio, con calma.",
+  "cierre": "Circuito de casa con cardio: pierna con sentadilla goblet suave, flexiones, burpees sin salto, remo TRX, kettlebell swing y escalador. Sin saltos ni comba hoy, porque el tobillo avisa 'algo': la comba la dejamos para cuando ese 'algo' desaparezca del todo. Recuerda el formato: los 6 en orden y repites el circuito entero 4 veces, no las 4 del primero seguidas. Apunta lo que uses en la sentadilla y en el swing, y las repeticiones del resto; en las notas, cómo notas el tobillo. ¡A darle con cabeza! 💪",
+  "notas_extra": "Lunes 14/12, Noel SOLO en casa, energia media, 30-35 min. Pidio mas cardio. Circuito 6 ejercicios x 4 vueltas: sentadilla goblet 1760 (mancuerna ~10-12 kg), flexiones 0662, burpees SIN salto 1160 (GIF con salto), remo TRX 0498, KB swing 8 kg 0549, escalador 0630. Opcional plancha estatica 0464. SIN comba ni saltos: Noel nota 'algo' en el tobillo, sin dolor, hace los ejercicios del fisio. Pedir notas del tobillo. REALIZADO 14/12 (en el sotano, TRX mantenido): 4 vueltas; sentadilla goblet 10/12/12/12 kg, KB swing 8x4; core hecho (plancha estatica opcional, segun nota). No reportadas reps de flexiones/burpees/remo/escalador ni estado del tobillo. CONFIRMADO por Noel: hizo los 6 ejercicios las 4 vueltas completas (sin reps anotadas) + core; tobillo SIN NINGUNA molestia (burpees sin salto, sentadilla goblet 12 kg, KB swing, escalador)."
+}

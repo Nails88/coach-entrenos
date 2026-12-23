@@ -1,0 +1,136 @@
+{
+  "fecha": "2026-12-16-casa",
+  "patron": "Full Body en casa — circuito con cardio (Noel solo) #2",
+  "entorno": "Casa — mancuernas (2 de 10 kg, o una hasta ~20 kg), kettlebell 8 kg, barra de dominadas, silla, gomas y esterilla",
+  "tiempo": "~35-40 min en total (calentamiento incluido)",
+  "energia": "Media",
+  "objetivo": "Definición / pérdida de grasa + más cardio",
+  "acento": "#ff7a3d",
+  "intro": "Segundo circuito de cuerpo entero en casa, con ejercicios distintos a los del 14/12 y un poco más de cardio, sin saltos ni comba. FORMATO CIRCUITO — importante: haz UN PASE COMPLETO de los 6 ejercicios en orden (1→6), uno detrás de otro con poco descanso; al acabar el 6º, descansas 60-75 s y repites el circuito entero. Son 4 VUELTAS A TODO en total (3 si vas flojo, 5 si vas sobrado). NO hagas las 4 rondas del primer ejercicio seguidas: es vuelta completa, y otra, y otra. Cubre pierna (zancada hacia atrás), tirón (dominadas), empuje (flexiones con pies elevados), cardio (burpees sin salto), cadena posterior (peso muerto rumano con 2 mancuernas) y core con cardio (plancha con toque de hombro). El tobillo va bien: la zancada va con la mancuerna al pecho, rango cómodo y pie de delante plano; si algo MOLESTA (no que canse), la cambias por la sentadilla goblet. En el registrador, apunta el PESO de la zancada y del peso muerto rumano, y las repeticiones del resto si quieres (puedes dejarlas en blanco).",
+  "calentamiento": "5 min SIN impacto (en casa no hay cinta): 10 círculos de brazos adelante y atrás · 12 puentes de glúteo suaves en la esterilla · 10 rotaciones de cadera por lado · círculos de tobillo (10 por lado) · 8 zancadas hacia atrás sin peso, con rango cómodo. Y tus ejercicios de tobillo del fisio, si te toca hoy.",
+  "bloques": [
+    {
+      "titulo": "🔁 CIRCUITO — 4 VUELTAS a todo el bloque (pase completo 1→6, repetir ×4), descanso 60-75s entre vueltas",
+      "ejercicios": [
+        {
+          "id": "0381",
+          "peso_id": "0381m",
+          "nombre": "Zancada hacia atrás con mancuerna al pecho",
+          "series": "4 vueltas",
+          "reps": "8 por pierna",
+          "descanso": "encadenado",
+          "tipo": "compuesto",
+          "referencia": "sin historial con peso: el 4/12 la hiciste sin peso (10 por pierna x2). Hoy empieza con 8-10 kg",
+          "musculos": [
+            "Cuádriceps",
+            "Glúteos",
+            "Isquiotibiales"
+          ],
+          "instruccion": "De pie, con UNA mancuerna sujeta contra el pecho con las dos manos (como en la goblet). Da un paso largo hacia ATRÁS y baja la rodilla de atrás hacia el suelo sin llegar a tocarlo, con el tronco recto y el peso sobre el pie de delante (pie plano, talón en el suelo). Empuja con el pie de delante para volver. Alterna piernas. El GIF lleva dos mancuernas a los lados: tú, una al pecho.",
+          "nota": "pierna y test de tobillo, en fresco. Rango cómodo, bajada controlada, talón de delante SIEMPRE en el suelo. Mancuerna al pecho porque es la forma más estable; si sale muy fácil, pásala a la mano del mismo lado que la pierna de delante. Si molesta, cámbiala por la sentadilla goblet."
+        },
+        {
+          "id": "0652",
+          "nombre": "Dominadas",
+          "series": "4 vueltas",
+          "reps": "4-5",
+          "descanso": "encadenado",
+          "tipo": "compuesto",
+          "referencia": "sin registro reciente; si no salen, negativas lentas (baja en 3-5 s)",
+          "musculos": [
+            "Dorsales",
+            "Espalda",
+            "Bíceps"
+          ],
+          "instruccion": "Cuélgate de la barra, agarre algo más ancho que los hombros. Tira llevando el pecho hacia la barra apretando la espalda y baja CONTROLADO (descuelga suave, sin saltar al suelo). Si no salen las repeticiones, sube con ayuda de la silla y baja lento en 3-5 segundos (negativas).",
+          "nota": "tu tirón vertical. 4-5 estrictas ya son exigentes; en las vueltas 3-4, si se atascan, tira de negativas. Baja siempre controlado, sin saltar al suelo."
+        },
+        {
+          "id": "0279",
+          "nombre": "Flexiones con los pies elevados en una silla",
+          "series": "4 vueltas",
+          "reps": "10",
+          "descanso": "encadenado",
+          "tipo": "compuesto",
+          "referencia": "sin registro: las flexiones normales las has hecho de 12",
+          "musculos": [
+            "Pecho",
+            "Hombro",
+            "Tríceps"
+          ],
+          "instruccion": "Pies apoyados en una silla estable y manos en el suelo algo más anchas que los hombros, cuerpo en línea recta. Baja el pecho al suelo con los codos a ~45° y empuja. Los pies elevados cargan más el pecho superior y el hombro.",
+          "nota": "empuje, un escalón más que las flexiones normales. Línea recta, abdomen y glúteo apretados. Si se atascan, vuelve a flexiones normales o con rodillas."
+        },
+        {
+          "id": "1160",
+          "nombre": "Burpees sin salto",
+          "series": "4 vueltas",
+          "reps": "8",
+          "descanso": "encadenado",
+          "tipo": "accesorio",
+          "referencia": "el 14/12 hiciste 6 por vuelta sin molestias; hoy 8",
+          "musculos": [
+            "Cuerpo entero",
+            "Cardio"
+          ],
+          "instruccion": "De pie, baja a la posición de plancha apoyando las manos (da un paso atrás con cada pie, sin saltar), haz una flexión (opcional), vuelve con un paso hasta las manos y ponte de pie sin salto, subiendo los brazos. Ritmo constante.",
+          "nota": "el cardio principal, ahora 8 en lugar de 6. SIN salto en ningún momento. El GIF lleva salto; tú, sin él. Ritmo sostenible."
+        },
+        {
+          "id": "1459",
+          "peso_id": "1459d",
+          "nombre": "Peso muerto rumano con 2 mancuernas",
+          "series": "4 vueltas",
+          "reps": "12",
+          "descanso": "encadenado",
+          "tipo": "compuesto",
+          "referencia": "sin historial con mancuernas (con barra: 20/40/60 kg el 4/12). Hoy 8-10 kg en cada mano",
+          "musculos": [
+            "Isquiotibiales",
+            "Glúteos",
+            "Espalda baja"
+          ],
+          "instruccion": "De pie con una mancuerna en cada mano por delante de los muslos, rodillas casi rectas y fijas. Lleva la CADERA atrás bajando el tronco con la espalda recta hasta notar el estiramiento del isquio, y sube apretando glúteo. Bisagra de cadera, no sentadilla.",
+          "nota": "cadena posterior sin impacto. Como 20 kg totales son ligeros para ti, compensa con tempo: baja en 3 segundos y haz una pausa de 1 segundo arriba apretando el glúteo. Espalda recta siempre."
+        },
+        {
+          "id": "3699",
+          "nombre": "Plancha con toque de hombro",
+          "series": "4 vueltas",
+          "reps": "16 toques en total (8 por lado)",
+          "descanso": "fin de vuelta",
+          "tipo": "accesorio",
+          "referencia": "sin registro: apunta las reps si quieres",
+          "musculos": [
+            "Core",
+            "Hombro",
+            "Cardio"
+          ],
+          "instruccion": "En posición de plancha alta, con las manos bajo los hombros y los pies algo separados. Levanta una mano y toca el hombro contrario, vuelve y alterna, manteniendo la cadera quieta, sin balancearte de un lado a otro.",
+          "nota": "core con un toque de cardio para cerrar la vuelta. La cadera, quieta; cuanto más separados los pies, más fácil. Cierre del circuito."
+        }
+      ]
+    },
+    {
+      "titulo": "🔸 OPCIONAL — core para cerrar (solo si te sobra tiempo y ganas)",
+      "ejercicios": [
+        {
+          "id": "0464",
+          "nombre": "🔸 OPCIONAL — Plancha estática",
+          "series": "2",
+          "tiempo": "40s",
+          "descanso": "30s",
+          "musculos": [
+            "Core",
+            "Abdomen"
+          ],
+          "instruccion": "Plancha sobre los antebrazos, codos bajo los hombros, cuerpo en línea recta de cabeza a talones. Aprieta glúteo y abdomen y aguanta quieto, sin giro (el GIF muestra una variante con giro: tú, estática).",
+          "nota": "tu cierre de core favorito, estática. Línea recta, sin dejar caer la cadera. OPCIONAL. (Si prefieres más core, hay también el cronómetro de 10 minutos.)"
+        }
+      ]
+    }
+  ],
+  "vuelta_calma": "3-4 min de estiramientos en la esterilla: cuádriceps de pie, isquios, glúteo (figura-4), pecho en el marco de la puerta y dorsal colgado de la barra. Respira hondo. Y tus ejercicios de tobillo del fisio, con calma.",
+  "cierre": "Segundo circuito de casa con cardio: zancada con mancuerna al pecho, dominadas, flexiones con pies elevados, burpees sin salto (8), peso muerto rumano con 2 mancuernas y plancha con toque de hombro. Sin saltos ni comba. Recuerda el formato: los 6 en orden y repites el circuito entero 4 veces, no las 4 del primero seguidas. Apunta los pesos de la zancada y el peso muerto, y en las notas, cómo notas el tobillo en la zancada. ¡A darle con cabeza! 💪",
+  "notas_extra": "Miercoles 16/12, Noel SOLO en casa, energia media, 35-40 min. Circuito #2, 6 ejercicios x 4 vueltas: zancada atras con mancuerna al pecho 0381 (peso_id 0381m, nuevo: antes sin peso), dominadas 0652, flexiones pies elevados 0279, burpees SIN salto 1160 (8), RDL con 2 mancuernas 1459 (peso_id 1459d, no mezclar con barra), plancha toque de hombro 3699. Opcional plancha estatica 0464. Tobillo sin molestias desde el 14/12 (a confirmar). Pedir notas del tobillo con la zancada. REALIZADO 16/12: 4 vueltas completas; zancada con mancuerna al pecho 10x4 kg; RDL 2 mancuernas 20 (2x10 total) x4; dominadas 4 por ronda SIN goma; sin core extra (opcional no hecho). Proximo dia casa: probar 5-6 dominadas CON GOMA de asistencia. Estado del tobillo con la zancada: no comentado. CONFIRMADO por Noel: tobillo bien, SIN molestia en la zancada con mancuerna de 10 kg."
+}
