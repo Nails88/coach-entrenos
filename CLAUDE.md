@@ -78,6 +78,9 @@ Mini-sesión de core en el suelo que Noel pide en días sin gym: **10 ejercicios
 - **Ideas para rotar:** V-ups (`0507` jackknife sit-up / `1014`), dead bug `0276`, reverse crunch `0872`, flutter kicks `0459`, elevación de piernas tumbado `0620`, giro ruso sin peso o con kettlebell `0687`, escalador lento `0630`, **rueda abdominal** (tiene una; GIF cercano `0971`/`3637`; empezar corto/de rodillas), **kettlebell de 8 kg** (vueltas alrededor del cuerpo / halo, windmill `0554`, giro ruso con KB; el catálogo no tiene el "around the body", usar un GIF cercano con `nombre` override).
 - Core en el suelo, nada de polea ni colgado (regla general más arriba).
 
+## RUTINA DE TOBILLO CON CRONÓMETRO (`construir-tobillo.js`, 23/12)
+Mini-rutina de fortalecimiento/estabilidad de tobillo de ~9 min (6 ejercicios, 2 pasadas de 35 s trabajo + 10 s descanso; en unilaterales, pasada 1 = derecha, 2 = izquierda), creada a petición de Noel. Primera versión: `sessions/2026-12-23-tobillo/`. Ejercicios: círculos de tobillo, elevación de talones doble y a una pierna, elevación de puntas (tibial), empuje del pie contra goma y equilibrio a una pierna con bisagra. **Complementa (no sustituye) los ejercicios del fisio**; si hay molestia >2/10 o que persista, avisar al fisio. Para otra versión edita el array `EJ` de `construir-tobillo.js`.
+
 ## REGISTRO DE PESOS (referencia entre sesiones)
 
 El usuario reporta los pesos usados tras entrenar (los suyos y los de su **novia**, entrenan juntos).
