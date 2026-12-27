@@ -5,6 +5,13 @@
     "ella": "Vicky"
   },
   "registro": {
+    "1160": [
+      {
+        "fecha": "2026-12-27",
+        "tu": "20 reps (burpees sin salto, al final)",
+        "ella": "-"
+      }
+    ],
     "1409": [
       {
         "fecha": "2026-09-08",
@@ -61,6 +68,13 @@
       {
         "fecha": "2026-12-18",
         "tu": "20/40/60 kg (barra, peso total con la barra)",
+        "ella": "-"
+      }
+    ],
+    "1700": [
+      {
+        "fecha": "2026-12-27",
+        "tu": "15/20/25 kg (push press con barra, prueba)",
         "ella": "-"
       }
     ],
@@ -993,6 +1007,34 @@
       {
         "fecha": "2026-12-16",
         "tu": "20/20/20/20 kg (total con 2 mancuernas, 2x10)",
+        "ella": "-"
+      }
+    ],
+    "0648": [
+      {
+        "fecha": "2026-12-27",
+        "tu": "5/15/20/25/30 kg (hang power clean, técnica, desde la cadera)",
+        "ella": "-"
+      }
+    ],
+    "0032": [
+      {
+        "fecha": "2026-12-27",
+        "tu": "40 kg (peso muerto, barra A, WOD escalera 10-8-6-4-2, mismo peso las 5 rondas)",
+        "ella": "-"
+      }
+    ],
+    "0648w": [
+      {
+        "fecha": "2026-12-27",
+        "tu": "25 kg (hang power clean, barra B, WOD 10-8-6-4-2, mismo peso las 5 rondas)",
+        "ella": "-"
+      }
+    ],
+    "1700b": [
+      {
+        "fecha": "2026-12-27",
+        "tu": "25 kg (push press, barra B, WOD 10-8-6-4-2, mismo peso las 5 rondas)",
         "ella": "-"
       }
     ]
