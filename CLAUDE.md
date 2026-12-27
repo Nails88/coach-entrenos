@@ -276,6 +276,7 @@ ni escribas HTML a mano. El flujo es:
      scroll bien en la app móvil, el botón "Abrir" del preview de enlaces va roto, y el hospedaje
      externo (GitHub Pages/githack) o es público o no se puede verificar desde el entorno. El
      Artifact es privado y verificable; el bloque de código da el copiado de un toque.
+   - **NUEVA HERRAMIENTA DE PUBLICACIÓN (desde 27/12):** el sandbox dejó de tener la tool `Artifact`; se usa el MCP **claude-artifacts** (`mcp__claude-artifacts__publish_files`, `edit_version`, `publish_version`, `get_artifact`). Exige un **documento HTML completo** con `<!DOCTYPE html>`, `<title>` y `<meta name="claude:search" ...>`: tras `construir-artifact.js` ejecuta `node envolver-artifact.js sessions/<fecha>/artifact.html "Título" "Descripción"` (genera `artifact-pub.html`) y publica ESE fichero como `index.html` (`publish_files`, files:[{as:"index.html", path:<abs>}], title, icon; para republicar pasa `slug` + `base_version` de `get_artifact`). Antes de la primera publicación de la sesión llama a `guide` (intent y topic `pages`). Los artefactos antiguos (panel de pesos QBzEUjW2AAP6v5VrgQT898, composición Y8RD4b3JMAVbBfJ6tNiSrN…) se republican con `slug` (su UUID o el enlace claude.ai); léelos con `get_artifact` para obtener `base_version`. Si se pierde el contenedor, el disco local desaparece: lo que importa está en git (rama de trabajo).
 8. **Commit + push** de `sessions/<fecha>/` (spec + index.html + artifact.html) a la rama de trabajo.
 
 ### Datos y ficheros
